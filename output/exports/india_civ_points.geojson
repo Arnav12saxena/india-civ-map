@@ -1,0 +1,1720 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8777,
+          19.076
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Mumbai",
+        "state": "Maharashtra",
+        "population_2011": 18394912,
+        "role": "FINANCIAL CAPITAL",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.209,
+          28.6139
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "New Delhi",
+        "state": "Delhi (NCT)",
+        "population_2011": 16349831,
+        "role": "IMPERIAL CAPITAL",
+        "marker-color": "#fbbf24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3639,
+          22.5726
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Kolkata",
+        "state": "West Bengal",
+        "population_2011": 14057991,
+        "role": "BENGAL METROPOLIS",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Chennai",
+        "state": "Tamil Nadu",
+        "population_2011": 8653521,
+        "role": "DETROIT & PORT HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5946,
+          12.9716
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Bengaluru",
+        "state": "Karnataka",
+        "population_2011": 8520435,
+        "role": "TECH CAPITAL",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.4867,
+          17.385
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Hyderabad",
+        "state": "Telangana",
+        "population_2011": 7677018,
+        "role": "DECCAN BIO & CLOUD",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.5714,
+          23.0225
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Ahmedabad",
+        "state": "Gujarat",
+        "population_2011": 6361084,
+        "role": "INDUSTRIAL TITAN",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8567,
+          18.5204
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Pune",
+        "state": "Maharashtra",
+        "population_2011": 5049968,
+        "role": "OXFORD OF THE EAST",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.8311,
+          21.1702
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Surat",
+        "state": "Gujarat",
+        "population_2011": 4591246,
+        "role": "DIAMOND & SILK PORT",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.7873,
+          26.9124
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Jaipur",
+        "state": "Rajasthan",
+        "population_2011": 3073350,
+        "role": "RAJPUT CITADEL",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3319,
+          26.4499
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Kanpur",
+        "state": "Uttar Pradesh",
+        "population_2011": 2920496,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.9462,
+          26.8467
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Lucknow",
+        "state": "Uttar Pradesh",
+        "population_2011": 2902920,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.1376,
+          25.5941
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Patna",
+        "state": "Bihar",
+        "population_2011": 2514590,
+        "role": "ANCIENT MAGADHA",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.0882,
+          21.1458
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Nagpur",
+        "state": "Maharashtra",
+        "population_2011": 2405665,
+        "role": "ZERO MILE LOGISTICS",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9558,
+          11.0168
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Coimbatore",
+        "state": "Tamil Nadu",
+        "population_2011": 2136916,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.2673,
+          9.9312
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Kochi",
+        "state": "Kerala",
+        "population_2011": 2119724,
+        "role": "SPICE HARBOR",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.2185,
+          17.6868
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Visakhapatnam",
+        "state": "Andhra Pradesh",
+        "population_2011": 2091811,
+        "role": "EASTERN NAVAL PORT",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.8577,
+          22.7196
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Indore",
+        "state": "Madhya Pradesh",
+        "population_2011": 1994397,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1812,
+          22.3072
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Vadodara",
+        "state": "Gujarat",
+        "population_2011": 1834000,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4126,
+          23.2599
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Bhopal",
+        "state": "Madhya Pradesh",
+        "population_2011": 1798218,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0081,
+          27.1767
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Agra",
+        "state": "Uttar Pradesh",
+        "population_2011": 1760285,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.648,
+          16.5062
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Vijayawada",
+        "state": "Andhra Pradesh",
+        "population_2011": 1476931,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.9739,
+          25.3176
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Varanasi",
+        "state": "Uttar Pradesh",
+        "population_2011": 1432280,
+        "role": "ETERNAL HOLY CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.7973,
+          34.0837
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Srinagar",
+        "state": "Jammu & Kashmir",
+        "population_2011": 1273312,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.8723,
+          31.634
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Amritsar",
+        "state": "Punjab",
+        "population_2011": 1159227,
+        "role": "SACRED GRANARY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0243,
+          26.2389
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Jodhpur",
+        "state": "Rajasthan",
+        "population_2011": 1137815,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.3096,
+          23.3441
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Ranchi",
+        "state": "Jharkhand",
+        "population_2011": 1073427,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.6394,
+          12.2958
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Mysuru",
+        "state": "Karnataka",
+        "population_2011": 1060120,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.7794,
+          30.7333
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Chandigarh",
+        "state": "Chandigarh (UT)",
+        "population_2011": 1055450,
+        "role": "PLANNED CAPITAL",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.1198,
+          9.9252
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Madurai",
+        "state": "Tamil Nadu",
+        "population_2011": 1017865,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          81.6296,
+          21.2514
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Raipur",
+        "state": "Chhattisgarh",
+        "population_2011": 1010433,
+        "role": "STATE HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.7362,
+          26.1445
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Guwahati",
+        "state": "Assam",
+        "population_2011": 962334,
+        "role": "BRAHMAPUTRA GATEWAY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.87,
+          32.73
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Jammu",
+        "state": "Jammu and Kashmir",
+        "population_2011": 951373,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.8245,
+          20.2961
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Bhubaneswar",
+        "state": "Odisha",
+        "population_2011": 885363,
+        "role": "KALINGA TEMPLE TECH",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.9366,
+          8.5241
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Thiruvananthapuram",
+        "state": "Kerala",
+        "population_2011": 743691,
+        "role": "ROCKET & LITERACY HUB",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.3953,
+          26.7271
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Siliguri",
+        "state": "West Bengal",
+        "population_2011": 701489,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.856,
+          12.9141
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Mangaluru",
+        "state": "Karnataka",
+        "population_2011": 619664,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.029,
+          30.318
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Dehradun",
+        "state": "Uttarakhand",
+        "population_2011": 578420,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.936,
+          24.817
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Imphal",
+        "state": "Manipur",
+        "population_2011": 418739,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.2869,
+          23.8314
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Agartala",
+        "state": "Tripura",
+        "population_2011": 400004,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.8944,
+          25.5822
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Shillong",
+        "state": "Meghalaya",
+        "population_2011": 354759,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7176,
+          23.7271
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Aizawl",
+        "state": "Mizoram",
+        "population_2011": 293416,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1722,
+          31.1033
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Shimla",
+        "state": "Himachal Pradesh",
+        "population_2011": 169578,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8278,
+          15.4989
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Panaji",
+        "state": "Goa",
+        "population_2011": 114405,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          92.7265,
+          11.6234
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Port Blair",
+        "state": "Andaman and Nicobar Islands",
+        "population_2011": 108058,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.6065,
+          27.3389
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Gangtok",
+        "state": "Sikkim",
+        "population_2011": 100286,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          94.1,
+          25.665
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Kohima",
+        "state": "Nagaland",
+        "population_2011": 99039,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.62,
+          27.1
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Itanagar",
+        "state": "Arunachal Pradesh",
+        "population_2011": 59490,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.5771,
+          34.1526
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Leh",
+        "state": "Ladakh",
+        "population_2011": 30870,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.64,
+          10.57
+        ]
+      },
+      "properties": {
+        "type": "city",
+        "name": "Kavaratti",
+        "state": "Lakshadweep",
+        "population_2011": 11210,
+        "role": "REGIONAL CITY",
+        "marker-color": "#38bdf8"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.1475,
+          27.7025
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Kangchenjunga",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.88,
+          21.84
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Sundarbans",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.6,
+          26.92
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Thar Great Dunes",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.06,
+          10.17
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Western Ghats (Anamudi)",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.32,
+          19.72
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Chilika Lagoon",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.507,
+          19.976
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Lonar Impact Crater",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.62,
+          30.73
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Valley of Flowers",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          93.78,
+          24.55
+        ]
+      },
+      "properties": {
+        "type": "natural_wonder",
+        "name": "Loktak Floating Lake",
+        "marker-color": "#f59e0b"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.0421,
+          27.1751
+        ]
+      },
+      "properties": {
+        "type": "cultural_wonder",
+        "name": "Taj Mahal",
+        "state": "Uttar Pradesh",
+        "marker-color": "#a855f7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.46,
+          15.335
+        ]
+      },
+      "properties": {
+        "type": "cultural_wonder",
+        "name": "Hampi Vijayanagara",
+        "state": "Karnataka",
+        "marker-color": "#a855f7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.0947,
+          19.8875
+        ]
+      },
+      "properties": {
+        "type": "cultural_wonder",
+        "name": "Konark Sun Temple",
+        "state": "Odisha",
+        "marker-color": "#a855f7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.1781,
+          20.0258
+        ]
+      },
+      "properties": {
+        "type": "cultural_wonder",
+        "name": "Ellora Kailasa Caves",
+        "state": "Maharashtra",
+        "marker-color": "#a855f7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.919,
+          24.8531
+        ]
+      },
+      "properties": {
+        "type": "cultural_wonder",
+        "name": "Khajuraho Temples",
+        "state": "Madhya Pradesh",
+        "marker-color": "#a855f7"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          70.22,
+          23.03
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Deendayal (Kandla) Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.85,
+          18.95
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Mumbai Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.95,
+          18.95
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "JNPT (Nhava Sheva)",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.8,
+          15.41
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Mormugao Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.82,
+          12.92
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "New Mangalore Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.27,
+          9.97
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Cochin Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.18,
+          8.76
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "V.O. Chidambaranar (Tuticorin)",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.29,
+          13.09
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Chennai Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.33,
+          13.26
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Kamarajar (Ennore) Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          83.29,
+          17.69
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Visakhapatnam Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          86.67,
+          20.26
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Paradip Port",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.06,
+          22.02
+        ]
+      },
+      "properties": {
+        "type": "port",
+        "name": "Syama Prasad Mookerjee (Kolkata-Haldia)",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.1,
+          28.56
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Delhi Indira Gandhi Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.87,
+          19.09
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Mumbai Chhatrapati Shivaji Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.71,
+          13.2
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Bengaluru Kempegowda Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.43,
+          17.24
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Hyderabad Rajiv Gandhi Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.17,
+          12.99
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Chennai Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          88.45,
+          22.65
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Kolkata Netaji Subhas Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.63,
+          23.07
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Ahmedabad SVPI",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.4,
+          10.15
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Kochi Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.92,
+          18.58
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Pune Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.87,
+          15.73
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Goa Manohar Intl (Mopa)",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.89,
+          26.76
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Lucknow CCS Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.81,
+          26.82
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Jaipur Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          91.59,
+          26.11
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Guwahati LGBI",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          76.92,
+          8.48
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Thiruvananthapuram Intl",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          85.82,
+          20.24
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Bhubaneswar Biju Patnaik",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.77,
+          33.99
+        ]
+      },
+      "properties": {
+        "type": "airport",
+        "name": "Srinagar Sheikh ul-Alam",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.71,
+          8.17
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Kudankulam Nuclear Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.35,
+          21.24
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Kakrapar Atomic Power Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          72.66,
+          19.83
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Tarapur Atomic Power Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          75.61,
+          24.87
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Rawatbhata Atomic Power Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          74.44,
+          14.86
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Kaiga Generating Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.17,
+          12.56
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Kalpakkam (Madras APS)",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.41,
+          28.16
+        ]
+      },
+      "properties": {
+        "type": "nuclear",
+        "name": "Narora Atomic Power Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.92,
+          27.54
+        ]
+      },
+      "properties": {
+        "type": "solar",
+        "name": "Bhadla Solar Park",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.45,
+          14.27
+        ]
+      },
+      "properties": {
+        "type": "solar",
+        "name": "Pavagada Solar Park",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          82.68,
+          24.1
+        ]
+      },
+      "properties": {
+        "type": "thermal",
+        "name": "Vindhyachal Thermal Station",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          69.55,
+          22.82
+        ]
+      },
+      "properties": {
+        "type": "thermal",
+        "name": "Mundra Thermal Complex",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.75,
+          17.4
+        ]
+      },
+      "properties": {
+        "type": "hydro",
+        "name": "Koyna Hydroelectric Project",
+        "marker-color": "#10b981"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          78.48,
+          30.38
+        ]
+      },
+      "properties": {
+        "type": "hydro",
+        "name": "Tehri Hydro Complex",
+        "marker-color": "#10b981"
+      }
+    }
+  ]
+}

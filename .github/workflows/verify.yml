@@ -1,0 +1,20 @@
+name: Verify India Civ Map Data & Integrity
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run dataset integrity and HTML parity tests
+        run: python -m unittest discover -s tests -v
+      - name: Verify query CLI smoke run
+        run: python scripts/query_map.py --city Bengaluru && python scripts/query_map.py --top-states nsdp

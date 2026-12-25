@@ -1,0 +1,42 @@
+name,kind,state,iata,capacity_mw,lat,lon,col,row,note
+Deendayal (Kandla) Port,port,Gujarat,,,23.03,70.22,4,48,Top Indian dry-bulk & crude oil gateway on Gulf of Kutch
+Mumbai Port,port,Maharashtra,,,18.95,72.85,14,61,Historic natural deep-water harbor of Western India
+JNPT (Nhava Sheva),port,Maharashtra,,,18.95,72.95,15,62,India's premier container port & WDFC western terminus
+Mormugao Port,port,Goa,,,15.41,73.8,17,73,Iron ore & bulk coastal export harbor at Zuari estuary
+New Mangalore Port,port,Karnataka,,,12.92,74.82,19,81,"All-weather coffee, petrochemical & LNG port"
+Cochin Port,port,Kerala,,,9.97,76.27,24,90,Vallarpadam ICTT transshipment hub & naval shipyard
+V.O. Chidambaranar (Tuticorin),port,Tamil Nadu,,,8.76,78.18,29,95,Gulf of Mannar deep-sea container & coastal thermal port
+Chennai Port,port,Tamil Nadu,,,13.09,80.29,35,80,Historic Coromandel container & automobile export gateway
+Kamarajar (Ennore) Port,port,Tamil Nadu,,,13.26,80.33,35,79,India's first corporatized major port near Chennai
+Visakhapatnam Port,port,Andhra Pradesh,,,17.69,83.29,43,65,Natural lagoon harbor protected by Dolphin's Nose
+Paradip Port,port,Odisha,,,20.26,86.67,52,57,"Major East Coast bulk iron ore, coal & alumina port"
+Syama Prasad Mookerjee (Kolkata-Haldia),port,West Bengal,,,22.02,88.06,57,52,Riverine dock complex serving Eastern India & Nepal/Bhutan
+Delhi Indira Gandhi Intl,airport,,DEL,,28.56,77.1,26,29,India's busiest passenger & air-cargo aviation hub
+Mumbai Chhatrapati Shivaji Intl,airport,,BOM,,19.09,72.87,15,60,Western commercial aviation fortress
+Bengaluru Kempegowda Intl,airport,,BLR,,13.2,77.71,28,80,South India's fastest-growing tech & perishable cargo hub
+Hyderabad Rajiv Gandhi Intl,airport,,HYD,,17.24,78.43,29,67,Deccan pharma cold-chain & transit aerotropolis
+Chennai Intl,airport,,MAA,,12.99,80.17,34,81,Coromandel passenger & electronics air freight gateway
+Kolkata Netaji Subhas Intl,airport,,CCU,,22.65,88.45,57,49,Primary aviation gateway to Eastern & Northeast India
+Ahmedabad SVPI,airport,,AMD,,23.07,72.63,14,48,Gujarat industrial & international diaspora hub
+Kochi Intl,airport,,COK,,10.15,76.4,25,90,World's first fully solar-powered international airport
+Pune Intl,airport,,PNQ,,18.58,73.92,17,62,Dual-use defense & Western Deccan tech gateway
+Goa Manohar Intl (Mopa),airport,,GOX,,15.73,73.87,17,72,Konkan coast tourism & charter hub
+Lucknow CCS Intl,airport,,LKO,,26.76,80.89,36,35,Central Gangetic aviation node
+Jaipur Intl,airport,,JAI,,26.82,75.81,22,35,Rajasthan heritage & gem-trade gateway
+Guwahati LGBI,airport,,GAU,,26.11,91.59,66,38,Brahmaputra regional hub linking all Seven Sisters
+Thiruvananthapuram Intl,airport,,TRV,,8.48,76.92,25,95,Southernmost peninsula aviation & VSSC corridor
+Bhubaneswar Biju Patnaik,airport,,BBI,,20.24,85.82,50,57,Kalinga coast aviation hub
+Srinagar Sheikh ul-Alam,airport,,SXR,,33.99,74.77,20,12,High-altitude Kashmir Valley airbridge
+Kudankulam Nuclear Station,nuclear,Tamil Nadu,,2000,8.17,77.71,28,96,India's largest operational nuclear power complex (NPCIL VVER)
+Kakrapar Atomic Power Station,nuclear,Gujarat,,1840,21.24,73.35,16,54,Home to India's first indigenous 700 MWe PHWR units
+Tarapur Atomic Power Station,nuclear,Maharashtra,,1400,19.83,72.66,14,58,India's oldest commercial nuclear reactor site (1969)
+Rawatbhata Atomic Power Station,nuclear,Rajasthan,,1180,24.87,75.61,22,42,Chambal basin heavy-water nuclear cluster
+Kaiga Generating Station,nuclear,Karnataka,,880,14.86,74.44,19,74,Western Ghats nuclear station in Uttara Kannada
+Kalpakkam (Madras APS),nuclear,Tamil Nadu,,440,12.56,80.17,34,82,IGCAR nuclear research & fast-breeder campus
+Narora Atomic Power Station,nuclear,Uttar Pradesh,,440,28.16,78.41,29,31,Upper Ganga plain seismic-hardened PHWR plant
+Bhadla Solar Park,solar,Rajasthan,,2245,27.54,71.92,11,33,"2,245 MW Thar Desert utility-scale solar powerhouse"
+Pavagada Solar Park,solar,Karnataka,,2050,14.27,77.45,27,76,"2,050 MW Deccan plateau clean energy park"
+Vindhyachal Thermal Station,thermal,Madhya Pradesh,,4760,24.1,82.68,42,44,India's largest coal-fired power station (NTPC Singrauli)
+Mundra Thermal Complex,thermal,Gujarat,,4620,22.82,69.55,5,48,Supercritical coastal power hub in Kutch
+Koyna Hydroelectric Project,hydro,Maharashtra,,1960,17.4,73.75,17,66,India's largest completed hydro complex in Western Ghats
+Tehri Hydro Complex,hydro,Uttarakhand,,1000,30.38,78.48,30,24,260.5 m tallest rockfill dam on Bhagirathi River

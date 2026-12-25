@@ -1,0 +1,56 @@
+name,category,place,lat,lon,col,row,note
+Iron,strategic,"Bailadila, Chhattisgarh",18.7,81.24,38,62,One of India's richest high-grade hematite iron ore deposits (GSI).
+Iron,strategic,"Noamundi-Singhbhum, Jharkhand",22.15,85.48,49,51,Historic Singhbhum iron ore belt feeding eastern steel plants.
+Iron,strategic,"Keonjhar, Odisha",21.63,85.58,50,52,Major share of India's iron ore reserves and annual output.
+Iron,strategic,"Ballari-Hospet, Karnataka",15.14,76.92,26,74,Sandur-Hospet Dharwar iron ore belt.
+Coal,strategic,"Jharia, Jharkhand",23.74,86.41,51,45,India's premier coking coal reserve in the Damodar valley.
+Coal,strategic,"Talcher, Odisha",20.95,85.22,48,55,Massive Gondwana thermal coalfield in Angul district.
+Coal,strategic,"Korba, Chhattisgarh",22.36,82.75,42,50,Major power-grade coal basin in central-eastern India.
+Coal,strategic,"Singrauli, Madhya Pradesh",24.19,82.67,42,44,Thick Gondwana coal seams powering northern thermal plants.
+Coal,strategic,"Raniganj, West Bengal",23.61,87.12,54,46,Oldest coal mining belt in India (since 1774).
+Oil,strategic,"Mumbai High (Offshore), Maharashtra",19.42,71.35,10,59,India's largest offshore petroleum & gas field in the Arabian Sea.
+Oil,strategic,"Digboi, Assam",27.39,95.62,77,33,Asia's oldest continuously producing oilfield (1901 refinery).
+Oil,strategic,"Barmer Basin, Rajasthan",25.75,71.39,10,39,Mangala-Bhagyam-Aishwarya onshore crude oil fields.
+Oil,strategic,"Ankleshwar, Gujarat",21.63,73.01,15,52,Major onshore Cambay Basin oil & gas field.
+Oil,strategic,"Krishna-Godavari Basin (Offshore), AP",16.45,82.35,40,69,Deepwater natural gas and hydrocarbon reserve in Bay of Bengal.
+Uranium,strategic,"Jaduguda, Jharkhand",22.65,86.35,51,49,India's first operational underground uranium mine (Singhbhum Shear Zone).
+Uranium,strategic,"Tummalapalle, Andhra Pradesh",14.32,78.26,29,76,One of the world's largest carbonate-hosted uranium deposits (Kadapa basin).
+Uranium,strategic,"Domiasiat, Meghalaya",25.32,91.22,66,40,Sandstone-hosted uranium occurrence on the Meghalaya plateau.
+Aluminum,strategic,"Panchpatmali (Koraput), Odisha",18.85,82.97,42,61,Largest single bauxite deposit in India (GSI/NALCO).
+Lithium,strategic,"Salal-Haimana (Reasi), J&K",33.15,74.83,20,14,Landmark GSI discovery of inferred lithium resources in the Himalayas.
+Copper,strategic,"Khetri, Rajasthan",28.0,75.79,22,31,Historic Aravalli copper belt mined since the Indus Valley / Vedic era.
+Copper,strategic,"Malanjkhand, Madhya Pradesh",22.02,80.71,36,51,India's largest single open-cast copper deposit.
+Horses,strategic,"Marwar (Jodhpur), Rajasthan",26.28,73.02,15,37,Home of the famed Marwari warhorse breed.
+Horses,strategic,"Kathiawar, Gujarat",22.3,70.8,9,50,Home of the indigenous Kathiawari cavalry breed.
+Niter,strategic,"Tirhut-Vaishali, Bihar",26.12,85.39,49,38,Historic Indo-Gangetic saltpeter (potassium nitrate) belt.
+Spices,luxury,"Idukki Cardamom Hills, Kerala",9.85,77.1,26,91,World-renowned Malabar black pepper & cardamom heartland.
+Spices,luxury,"Guntur, Andhra Pradesh",16.31,80.44,35,70,Major global hub for chillies and turmeric.
+Tea,luxury,"Upper Assam (Dibrugarh), Assam",27.47,94.91,75,33,Single largest tea-growing region in the world.
+Tea,luxury,"Darjeeling, West Bengal",27.04,88.26,58,34,High-altitude Himalayan tea renowned worldwide.
+Coffee,luxury,"Chikmagalur, Karnataka",13.32,75.77,22,79,Birthplace of Indian coffee cultivation in the Western Ghats.
+Silk,luxury,"Mysuru-Ramanagara, Karnataka",12.3,76.64,25,83,India's largest mulberry silk belt.
+Silk,luxury,"Kanchipuram, Tamil Nadu",12.83,79.7,33,81,Historic temple silk weaving capital.
+Cotton,luxury,"Akola-Vidarbha, Maharashtra",20.7,77.0,25,55,Fertile Deccan black regur soil cotton belt.
+Cotton,luxury,"Surendranagar, Gujarat",22.3,71.6,11,50,Leading cotton-producing zone of western India.
+Diamonds,luxury,"Panna, Madhya Pradesh",24.72,80.19,35,42,India's active kimberlite diamond belt.
+Marble,luxury,"Makrana, Rajasthan",27.04,74.72,19,35,Famed pure white marble used in the Taj Mahal.
+Salt,luxury,"Great Rann of Kutch, Gujarat",23.85,69.75,5,45,India's premier marine and desert salt pans.
+Gems,luxury,"Sambhar-Jaipur Belt, Rajasthan",26.85,75.0,20,35,"Gem cutting, garnet & emerald craft center."
+Pearls,luxury,"Gulf of Mannar (Thoothukudi), Tamil Nadu",8.76,78.3,29,95,Historic pearl fishery coast of southern India.
+Sugar,luxury,"Muzaffarnagar, Uttar Pradesh",29.47,77.7,28,26,Heart of the Upper Doab sugarcane belt.
+Sugar,luxury,"Kolhapur, Maharashtra",16.7,74.24,18,68,High-recovery tropical sugarcane belt.
+Rice,bonus,"Bardhaman, West Bengal",23.23,87.86,55,47,Granary of Bengal in the fertile Gangetic delta.
+Rice,bonus,"Thanjavur (Kaveri Delta), Tamil Nadu",10.79,79.14,32,88,Ancient Rice Bowl of South India.
+Rice,bonus,"West Godavari, Andhra Pradesh",16.54,81.52,38,69,High-yield deltaic paddy belt.
+Rice,bonus,"Sambalpur-Hirakud, Odisha",21.45,83.97,45,53,Irrigated Mahanadi rice valley.
+Wheat,bonus,"Ludhiana, Punjab",30.9,75.86,23,22,Heartland of India's Green Revolution wheat belt.
+Wheat,bonus,"Karnal, Haryana",29.69,76.99,26,26,Premier wheat and basmati research & cultivation zone.
+Wheat,bonus,"Ujjain-Malwa, Madhya Pradesh",23.18,75.78,22,47,Sharbati wheat plateau of central India.
+Cattle,bonus,"Anand, Gujarat",22.56,72.93,14,49,White Revolution dairy capital of India.
+Cattle,bonus,"Rohtak, Haryana",28.89,76.6,25,28,Murrah dairy belt of northern India.
+Fish,bonus,"Ratnagiri Coast, Maharashtra",17.1,73.15,15,67,Rich Arabian Sea pelagic fishery.
+Fish,bonus,"Malabar Coast, Kerala",10.9,75.85,22,87,Nutrient-rich monsoon upwelling fishery.
+Fish,bonus,"Chilika Coast, Odisha",19.65,85.45,49,59,Brackish & marine coastal fishery.
+Fish,bonus,Andaman Waters,11.4,92.95,70,86,Coral reef & oceanic tuna fishery.
+Bananas,bonus,"Jalgaon, Maharashtra",21.0,75.56,22,54,India's largest banana-producing district.
+Stone,bonus,"Balaghat, Madhya Pradesh",21.8,80.19,35,52,Core of the central Indian manganese & stone belt.
