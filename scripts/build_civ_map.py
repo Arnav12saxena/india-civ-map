@@ -491,6 +491,37 @@ def compute_yields(tile: dict) -> Dict[str, int]:
         for k, v in nw["yields"].items():
             y[k] += v
 
+    cw = tile.get("cultural_wonder")
+    if cw:
+        for k, v in cw["yields"].items():
+            y[k] += v
+
+    dc = tile.get("district_civ")
+    if dc:
+        dc_bonus = {
+            "Campus": {"science": 3},
+            "Industrial Zone": {"production": 3},
+            "Commercial Hub": {"gold": 3},
+            "Harbor": {"gold": 2, "food": 1},
+            "Theater Square": {"culture": 3},
+            "Holy Site": {"faith": 3},
+            "Aerodrome": {"production": 2, "gold": 1},
+            "Spaceport": {"science": 3, "production": 2},
+            "Government Plaza": {"culture": 2, "gold": 2},
+            "Encampment": {"production": 2},
+        }
+        for k, v in dc_bonus.get(dc, {}).items():
+            y[k] += v
+
+    st_stats = tile.get("state_stats")
+    if st_stats and t not in ("ocean", "coast") and e != "mountain":
+        if st_stats.get("nsdp_inr", 0) >= 300000 and (tile.get("city") or dc):
+            y["gold"] += 1
+        if st_stats.get("literacy", 0) >= 82.0 and (tile.get("city") or dc == "Campus"):
+            y["science"] += 1
+        if st_stats.get("rainfall_mm", 0) >= 2000 and t in ("grassland", "plains") and f in ("floodplains", "rainforest", "marsh"):
+            y["food"] += 1
+
     if tile.get("city"):
         y["food"] = max(2, y["food"])
         y["production"] = max(1, y["production"])
@@ -704,8 +735,11 @@ def build_map() -> dict:
                 "river_names": [],
                 "resource": None,
                 "natural_wonder": None,
+                "cultural_wonder": None,
+                "district_civ": None,
                 "city": None,
                 "owner_city": None,
+                "state_stats": None,
                 "yields": {},
             }
 
@@ -761,6 +795,12 @@ def build_map() -> dict:
         candidates.sort(key=lambda item: item[0])
         return candidates[0][1]
 
+    state_stats_map = raw.get("state_stats", {})
+    city_profiles_map = raw.get("city_profiles", {})
+    for t in tiles:
+        if t["territory"] == "india" and t.get("state"):
+            t["state_stats"] = state_stats_map.get(t["state"], state_stats_map.get("India"))
+
     # Place Natural Wonders
     placed_wonders = []
     for nw in raw["natural_wonders"]:
@@ -807,10 +847,69 @@ def build_map() -> dict:
             )
         if target:
             civ_pop = max(2, min(14, round(math.log10(max(10000, city["population_2011"])) * 3.1 - 11.5)))
-            city_obj = {**city, "civ_population": civ_pop, "col": target["col"], "row": target["row"]}
+            prof = city_profiles_map.get(city["name"], {})
+            st_st = state_stats_map.get(target.get("state"), state_stats_map.get("India", {}))
+            city_obj = {
+                **city,
+                "civ_population": civ_pop,
+                "col": target["col"],
+                "row": target["row"],
+                "x": target["x"],
+                "y": target["y"],
+                "pill": prof.get("pill") or ("NATIONAL CAPITAL" if city["is_capital"] else "STATE HUB" if city["population_2011"] >= 1000000 else "REGIONAL CITY"),
+                "gdp_usd_b": prof.get("gdp_usd_b"),
+                "tech_share_pct": prof.get("tech_share_pct"),
+                "workforce_label": prof.get("workforce_label"),
+                "districts_planned": prof.get("districts", []),
+                "state_literacy": st_st.get("literacy"),
+                "state_nsdp_inr": st_st.get("nsdp_inr"),
+                "state_density": st_st.get("density"),
+            }
             target["city"] = city_obj
             target["owner_city"] = city["name"]
             placed_cities.append(city_obj)
+
+    # Place Civ Districts adjacent to major cities
+    placed_districts = []
+    for c in placed_cities:
+        if not c["districts_planned"]:
+            continue
+        nbrs = [tile_map[n] for n in oddr_neighbors(c["col"], c["row"])]
+        for dtype in c["districts_planned"]:
+            chosen_tile = None
+            if dtype == "Harbor":
+                sea_nbrs = [nt for nt in nbrs if nt["terrain"] == "coast" and nt["district_civ"] is None and nt["city"] is None]
+                if sea_nbrs:
+                    chosen_tile = sea_nbrs[0]
+            if chosen_tile is None:
+                land_nbrs = [
+                    nt for nt in nbrs
+                    if nt["territory"] == "india"
+                    and nt["city"] is None
+                    and nt["natural_wonder"] is None
+                    and nt["elevation"] != "mountain"
+                    and nt["district_civ"] is None
+                ]
+                if land_nbrs:
+                    land_nbrs.sort(key=lambda nt: deterministic_hash(nt["col"], nt["row"], len(dtype)))
+                    chosen_tile = land_nbrs[0]
+            if chosen_tile is not None:
+                chosen_tile["district_civ"] = dtype
+                if chosen_tile["owner_city"] is None:
+                    chosen_tile["owner_city"] = c["name"]
+                placed_districts.append({"city": c["name"], "type": dtype, "col": chosen_tile["col"], "row": chosen_tile["row"]})
+
+    # Place Cultural Wonders (UNESCO Heritage Landmarks)
+    placed_cultural_wonders = []
+    for cw in raw.get("cultural_wonders", []):
+        target = find_nearest_tile(
+            cw["lat"],
+            cw["lon"],
+            lambda t: t["territory"] == "india" and t["city"] is None and t["natural_wonder"] is None and t["cultural_wonder"] is None,
+        )
+        if target:
+            target["cultural_wonder"] = cw
+            placed_cultural_wonders.append({**cw, "col": target["col"], "row": target["row"]})
 
     # Assign cultural territory borders around cities (nearest-city Voronoi up to radius 4/3/2)
     for t in tiles:
@@ -826,6 +925,35 @@ def build_map() -> dict:
                 best_city = c["name"]
         if best_city:
             t["owner_city"] = best_city
+
+    # Place Real Infrastructure (Ports, Airports, Power Plants) with minimal overlap
+    placed_infra = []
+    used_infra_hexes = set()
+    infra_raw = raw.get("infrastructure", {})
+    for group_key in ("ports", "airports", "power_plants"):
+        for item in infra_raw.get(group_key, []):
+            if item["kind"] == "port":
+                pred = lambda t: (t["terrain"] == "coast" or (t["territory"] == "india" and any(tile_map[n]["terrain"] == "coast" for n in oddr_neighbors(t["col"], t["row"])))) and (t["col"], t["row"]) not in used_infra_hexes
+            else:
+                pred = lambda t: t["territory"] == "india" and t["elevation"] != "mountain" and (t["col"], t["row"]) not in used_infra_hexes
+            target = find_nearest_tile(item["lat"], item["lon"], pred)
+            if not target:
+                target = find_nearest_tile(item["lat"], item["lon"], lambda t: t["territory"] != "neighbor_land")
+            if target:
+                used_infra_hexes.add((target["col"], target["row"]))
+                placed_infra.append({**item, "col": target["col"], "row": target["row"], "x": target["x"], "y": target["y"]})
+
+    # Resolve Trade Corridors via placed cities
+    city_by_name = {c["name"]: c for c in placed_cities}
+    placed_corridors = []
+    for corr in raw.get("trade_corridors", []):
+        pts = []
+        for cname in corr["via"]:
+            cobj = city_by_name.get(cname)
+            if cobj:
+                pts.append({"city": cname, "col": cobj["col"], "row": cobj["row"], "x": cobj["x"], "y": cobj["y"]})
+        if len(pts) >= 2:
+            placed_corridors.append({**corr, "nodes": pts})
 
     # Place Real Resources
     placed_resources = []
@@ -869,8 +997,12 @@ def build_map() -> dict:
         "states_count": len({t["state"] for t in india_tiles if t["state"]}),
         "districts_count": len({t["district"] for t in india_tiles if t["district"]}),
         "cities_count": len(placed_cities),
+        "districts_civ_count": len(placed_districts),
         "resources_count": len(placed_resources),
         "natural_wonders_count": len(placed_wonders),
+        "cultural_wonders_count": len(placed_cultural_wonders),
+        "infra_count": len(placed_infra),
+        "corridors_count": len(placed_corridors),
         "rivers_count": len(raw["rivers"]),
         "river_hexes": sum(1 for t in india_tiles if t["rivers"]),
         "terrain_breakdown": {},
@@ -892,9 +1024,14 @@ def build_map() -> dict:
             "india_soi": soi_outline_xy,
             "sri_lanka": [sri_lanka_xy],
         },
+        "state_stats": state_stats_map,
         "rivers": raw["rivers"],
         "cities": placed_cities,
+        "districts_civ": placed_districts,
         "natural_wonders": placed_wonders,
+        "cultural_wonders": placed_cultural_wonders,
+        "infrastructure": placed_infra,
+        "trade_corridors": placed_corridors,
         "resources": placed_resources,
         "tiles": tiles,
     }
@@ -907,7 +1044,7 @@ def main() -> None:
     s = result["metadata"]["summary"]
     print(f"Generated {OUT_JSON_PATH}")
     print(f"Grid: {s['cols']}x{s['rows']} = {s['total_hexes']} hexes | India land: {s['india_land_hexes']} hexes")
-    print(f"States: {s['states_count']} | Districts covered: {s['districts_count']} | Cities: {s['cities_count']} | Resources: {s['resources_count']} | Wonders: {s['natural_wonders_count']} | River hexes: {s['river_hexes']}")
+    print(f"States: {s['states_count']} | Districts covered: {s['districts_count']} | Cities: {s['cities_count']} | Civ Districts: {s['districts_civ_count']} | Resources: {s['resources_count']} | Wonders: {s['natural_wonders_count']}+{s['cultural_wonders_count']} | Infra: {s['infra_count']} | Corridors: {s['corridors_count']} | River hexes: {s['river_hexes']}")
 
 
 if __name__ == "__main__":

@@ -9,157 +9,614 @@
       "lon_max": 97.9
     },
     "sources": [
-      "Survey of India State & Country Boundaries (DataMeet / india-soi.geojson)",
-      "Census of India 2011 (Urban Agglomeration, Municipal & District Data)",
-      "Geological Survey of India (GSI) & Indian Bureau of Mines (IBM)",
-      "Ministry of Agriculture & Farmers Welfare (Crop Belts)",
-      "Central Water Commission (Major River Basins)"
+      "Survey of India GeoJSON (Full National Borders & Islands)",
+      "Census of India 2011 (City Pop, State Density & Literacy %)",
+      "RBI Handbook / MOSPI 2023-25 (Per Capita NSDP Current Prices)",
+      "IMD Long-Period Normals (Annual Rainfall mm)",
+      "Ministry of Ports & AAI (12 Major Ports & Top 16 Airports)",
+      "NPCIL / MNRE / NTPC (Nuclear, Solar, Thermal & Hydro Stations)",
+      "GSI / IBM / UNESCO (Minerals, Natural & Cultural Wonders)"
     ]
   },
   "mainland_polygon": [
-    [23.70, 68.12],
-    [24.30, 68.55],
-    [24.45, 69.80],
-    [24.75, 71.05],
-    [25.75, 70.15],
-    [26.85, 69.50],
-    [27.80, 70.25],
-    [28.80, 71.90],
-    [30.00, 73.85],
-    [31.10, 74.55],
-    [32.20, 74.50],
-    [32.75, 74.85],
-    [33.40, 73.90],
-    [34.25, 73.75],
-    [34.70, 74.40],
-    [35.10, 75.40],
-    [35.65, 76.85],
-    [35.50, 77.90],
-    [34.60, 78.90],
-    [33.75, 79.35],
-    [32.70, 78.95],
-    [32.00, 78.75],
-    [31.35, 78.95],
-    [30.95, 79.75],
-    [30.25, 80.35],
-    [29.40, 80.25],
-    [28.80, 80.05],
-    [28.20, 81.20],
-    [27.45, 82.50],
-    [27.35, 84.10],
-    [26.65, 85.50],
-    [26.45, 87.30],
-    [26.55, 88.15],
-    [27.15, 88.05],
-    [27.85, 88.15],
-    [27.95, 88.85],
-    [27.15, 88.90],
-    [26.65, 88.75],
-    [26.25, 88.30],
-    [26.25, 89.45],
-    [26.05, 89.85],
-    [26.75, 89.95],
-    [26.85, 91.60],
-    [27.45, 91.65],
-    [27.85, 92.20],
-    [28.20, 93.40],
-    [28.95, 94.70],
-    [29.25, 96.10],
-    [28.35, 97.42],
-    [27.35, 97.10],
-    [26.80, 95.85],
-    [25.75, 95.15],
-    [24.65, 94.70],
-    [23.85, 94.15],
-    [23.10, 93.35],
-    [22.00, 93.05],
-    [22.90, 92.30],
-    [23.75, 92.25],
-    [24.00, 91.45],
-    [23.40, 91.15],
-    [24.15, 91.65],
-    [24.90, 92.55],
-    [25.15, 91.40],
-    [25.35, 90.00],
-    [25.75, 89.85],
-    [26.15, 89.70],
-    [26.15, 88.80],
-    [25.35, 88.75],
-    [24.65, 88.15],
-    [23.75, 88.80],
-    [22.70, 88.95],
-    [21.65, 89.05],
-    [21.60, 88.10],
-    [21.65, 87.50],
-    [20.75, 87.05],
-    [19.85, 86.10],
-    [19.15, 84.85],
-    [18.10, 83.80],
-    [17.65, 83.25],
-    [16.70, 82.30],
-    [15.85, 80.95],
-    [15.05, 80.05],
-    [13.65, 80.25],
-    [12.60, 80.20],
-    [11.35, 79.85],
-    [10.30, 79.85],
-    [9.25, 79.35],
-    [9.00, 78.25],
-    [8.08, 77.55],
-    [8.45, 76.90],
-    [9.45, 76.30],
-    [10.50, 76.00],
-    [11.85, 75.35],
-    [13.10, 74.75],
-    [14.80, 74.10],
-    [16.05, 73.45],
-    [17.90, 73.00],
-    [19.05, 72.82],
-    [20.30, 72.75],
-    [21.55, 72.60],
-    [21.70, 72.25],
-    [20.85, 71.15],
-    [20.75, 70.40],
-    [21.65, 69.55],
-    [22.40, 69.00],
-    [22.90, 70.10],
-    [22.95, 69.25],
-    [23.25, 68.55],
-    [23.70, 68.12]
+    [
+      23.7,
+      68.12
+    ],
+    [
+      24.3,
+      68.55
+    ],
+    [
+      24.45,
+      69.8
+    ],
+    [
+      24.75,
+      71.05
+    ],
+    [
+      25.75,
+      70.15
+    ],
+    [
+      26.85,
+      69.5
+    ],
+    [
+      27.8,
+      70.25
+    ],
+    [
+      28.8,
+      71.9
+    ],
+    [
+      30.0,
+      73.85
+    ],
+    [
+      31.1,
+      74.55
+    ],
+    [
+      32.2,
+      74.5
+    ],
+    [
+      32.75,
+      74.85
+    ],
+    [
+      33.4,
+      73.9
+    ],
+    [
+      34.25,
+      73.75
+    ],
+    [
+      34.7,
+      74.4
+    ],
+    [
+      35.1,
+      75.4
+    ],
+    [
+      35.65,
+      76.85
+    ],
+    [
+      35.5,
+      77.9
+    ],
+    [
+      34.6,
+      78.9
+    ],
+    [
+      33.75,
+      79.35
+    ],
+    [
+      32.7,
+      78.95
+    ],
+    [
+      32.0,
+      78.75
+    ],
+    [
+      31.35,
+      78.95
+    ],
+    [
+      30.95,
+      79.75
+    ],
+    [
+      30.25,
+      80.35
+    ],
+    [
+      29.4,
+      80.25
+    ],
+    [
+      28.8,
+      80.05
+    ],
+    [
+      28.2,
+      81.2
+    ],
+    [
+      27.45,
+      82.5
+    ],
+    [
+      27.35,
+      84.1
+    ],
+    [
+      26.65,
+      85.5
+    ],
+    [
+      26.45,
+      87.3
+    ],
+    [
+      26.55,
+      88.15
+    ],
+    [
+      27.15,
+      88.05
+    ],
+    [
+      27.85,
+      88.15
+    ],
+    [
+      27.95,
+      88.85
+    ],
+    [
+      27.15,
+      88.9
+    ],
+    [
+      26.65,
+      88.75
+    ],
+    [
+      26.25,
+      88.3
+    ],
+    [
+      26.25,
+      89.45
+    ],
+    [
+      26.05,
+      89.85
+    ],
+    [
+      26.75,
+      89.95
+    ],
+    [
+      26.85,
+      91.6
+    ],
+    [
+      27.45,
+      91.65
+    ],
+    [
+      27.85,
+      92.2
+    ],
+    [
+      28.2,
+      93.4
+    ],
+    [
+      28.95,
+      94.7
+    ],
+    [
+      29.25,
+      96.1
+    ],
+    [
+      28.35,
+      97.42
+    ],
+    [
+      27.35,
+      97.1
+    ],
+    [
+      26.8,
+      95.85
+    ],
+    [
+      25.75,
+      95.15
+    ],
+    [
+      24.65,
+      94.7
+    ],
+    [
+      23.85,
+      94.15
+    ],
+    [
+      23.1,
+      93.35
+    ],
+    [
+      22.0,
+      93.05
+    ],
+    [
+      22.9,
+      92.3
+    ],
+    [
+      23.75,
+      92.25
+    ],
+    [
+      24.0,
+      91.45
+    ],
+    [
+      23.4,
+      91.15
+    ],
+    [
+      24.15,
+      91.65
+    ],
+    [
+      24.9,
+      92.55
+    ],
+    [
+      25.15,
+      91.4
+    ],
+    [
+      25.35,
+      90.0
+    ],
+    [
+      25.75,
+      89.85
+    ],
+    [
+      26.15,
+      89.7
+    ],
+    [
+      26.15,
+      88.8
+    ],
+    [
+      25.35,
+      88.75
+    ],
+    [
+      24.65,
+      88.15
+    ],
+    [
+      23.75,
+      88.8
+    ],
+    [
+      22.7,
+      88.95
+    ],
+    [
+      21.65,
+      89.05
+    ],
+    [
+      21.6,
+      88.1
+    ],
+    [
+      21.65,
+      87.5
+    ],
+    [
+      20.75,
+      87.05
+    ],
+    [
+      19.85,
+      86.1
+    ],
+    [
+      19.15,
+      84.85
+    ],
+    [
+      18.1,
+      83.8
+    ],
+    [
+      17.65,
+      83.25
+    ],
+    [
+      16.7,
+      82.3
+    ],
+    [
+      15.85,
+      80.95
+    ],
+    [
+      15.05,
+      80.05
+    ],
+    [
+      13.65,
+      80.25
+    ],
+    [
+      12.6,
+      80.2
+    ],
+    [
+      11.35,
+      79.85
+    ],
+    [
+      10.3,
+      79.85
+    ],
+    [
+      9.25,
+      79.35
+    ],
+    [
+      9.0,
+      78.25
+    ],
+    [
+      8.08,
+      77.55
+    ],
+    [
+      8.45,
+      76.9
+    ],
+    [
+      9.45,
+      76.3
+    ],
+    [
+      10.5,
+      76.0
+    ],
+    [
+      11.85,
+      75.35
+    ],
+    [
+      13.1,
+      74.75
+    ],
+    [
+      14.8,
+      74.1
+    ],
+    [
+      16.05,
+      73.45
+    ],
+    [
+      17.9,
+      73.0
+    ],
+    [
+      19.05,
+      72.82
+    ],
+    [
+      20.3,
+      72.75
+    ],
+    [
+      21.55,
+      72.6
+    ],
+    [
+      21.7,
+      72.25
+    ],
+    [
+      20.85,
+      71.15
+    ],
+    [
+      20.75,
+      70.4
+    ],
+    [
+      21.65,
+      69.55
+    ],
+    [
+      22.4,
+      69.0
+    ],
+    [
+      22.9,
+      70.1
+    ],
+    [
+      22.95,
+      69.25
+    ],
+    [
+      23.25,
+      68.55
+    ],
+    [
+      23.7,
+      68.12
+    ]
   ],
   "islands": [
     {
       "name": "North & Middle Andaman",
       "region": "Andaman & Nicobar Islands",
-      "polygon": [[13.55, 92.85], [13.55, 93.10], [12.35, 92.95], [12.35, 92.65], [13.55, 92.85]]
+      "polygon": [
+        [
+          13.55,
+          92.85
+        ],
+        [
+          13.55,
+          93.1
+        ],
+        [
+          12.35,
+          92.95
+        ],
+        [
+          12.35,
+          92.65
+        ],
+        [
+          13.55,
+          92.85
+        ]
+      ]
     },
     {
       "name": "South & Little Andaman",
       "region": "Andaman & Nicobar Islands",
-      "polygon": [[12.20, 92.55], [12.20, 92.90], [10.55, 92.65], [10.55, 92.35], [12.20, 92.55]]
+      "polygon": [
+        [
+          12.2,
+          92.55
+        ],
+        [
+          12.2,
+          92.9
+        ],
+        [
+          10.55,
+          92.65
+        ],
+        [
+          10.55,
+          92.35
+        ],
+        [
+          12.2,
+          92.55
+        ]
+      ]
     },
     {
       "name": "Nicobar Islands",
       "region": "Andaman & Nicobar Islands",
-      "polygon": [[9.25, 92.65], [9.25, 93.05], [6.75, 93.95], [6.75, 93.55], [9.25, 92.65]]
+      "polygon": [
+        [
+          9.25,
+          92.65
+        ],
+        [
+          9.25,
+          93.05
+        ],
+        [
+          6.75,
+          93.95
+        ],
+        [
+          6.75,
+          93.55
+        ],
+        [
+          9.25,
+          92.65
+        ]
+      ]
     },
     {
       "name": "Lakshadweep",
       "region": "Lakshadweep",
-      "polygon": [[11.65, 72.10], [11.65, 73.15], [10.05, 73.15], [10.05, 72.10], [11.65, 72.10]]
+      "polygon": [
+        [
+          11.65,
+          72.1
+        ],
+        [
+          11.65,
+          73.15
+        ],
+        [
+          10.05,
+          73.15
+        ],
+        [
+          10.05,
+          72.1
+        ],
+        [
+          11.65,
+          72.1
+        ]
+      ]
     }
   ],
   "sri_lanka_polygon": [
-    [9.82, 80.15], [9.15, 80.90], [8.15, 81.55], [7.00, 81.85], [6.00, 80.90],
-    [6.05, 80.15], [7.15, 79.80], [8.50, 79.85], [9.55, 79.95], [9.82, 80.15]
+    [
+      9.82,
+      80.15
+    ],
+    [
+      9.15,
+      80.9
+    ],
+    [
+      8.15,
+      81.55
+    ],
+    [
+      7.0,
+      81.85
+    ],
+    [
+      6.0,
+      80.9
+    ],
+    [
+      6.05,
+      80.15
+    ],
+    [
+      7.15,
+      79.8
+    ],
+    [
+      8.5,
+      79.85
+    ],
+    [
+      9.55,
+      79.95
+    ],
+    [
+      9.82,
+      80.15
+    ]
   ],
   "regions": [
     {
       "name": "Ladakh & Karakoram",
       "state": "Ladakh",
       "biome": "snow_mountain",
-      "lat_range": [32.7, 36.2],
-      "lon_range": [75.0, 79.6],
+      "lat_range": [
+        32.7,
+        36.2
+      ],
+      "lon_range": [
+        75.0,
+        79.6
+      ],
       "base_elevation": 3,
       "description": "High-altitude cold desert and Karakoram-Himalayan peaks above 3,500 m."
     },
@@ -167,8 +624,14 @@
       "name": "Kashmir Valley & Pir Panjal",
       "state": "Jammu & Kashmir",
       "biome": "tundra_hills",
-      "lat_range": [32.4, 35.1],
-      "lon_range": [73.6, 76.2],
+      "lat_range": [
+        32.4,
+        35.1
+      ],
+      "lon_range": [
+        73.6,
+        76.2
+      ],
       "base_elevation": 2,
       "description": "Alpine valley flanked by Pir Panjal and Greater Himalayas."
     },
@@ -176,8 +639,14 @@
       "name": "Western Himalayas",
       "state": "Himachal Pradesh & Uttarakhand",
       "biome": "mountain_forest",
-      "lat_range": [29.0, 33.1],
-      "lon_range": [75.8, 80.8],
+      "lat_range": [
+        29.0,
+        33.1
+      ],
+      "lon_range": [
+        75.8,
+        80.8
+      ],
       "base_elevation": 2,
       "description": "Forested Himalayan ridges, glaciers (Gangotri/Yamunotri), and alpine meadows."
     },
@@ -185,8 +654,14 @@
       "name": "Eastern Himalayas",
       "state": "Sikkim & Arunachal Pradesh",
       "biome": "mountain_jungle",
-      "lat_range": [26.8, 29.5],
-      "lon_range": [88.0, 97.5],
+      "lat_range": [
+        26.8,
+        29.5
+      ],
+      "lon_range": [
+        88.0,
+        97.5
+      ],
       "base_elevation": 2,
       "description": "Steep biodiversity-rich Eastern Himalayan slopes from Kangchenjunga to Kibithu."
     },
@@ -194,8 +669,14 @@
       "name": "Thar Desert (Marusthali)",
       "state": "Rajasthan",
       "biome": "desert",
-      "lat_range": [24.7, 29.2],
-      "lon_range": [69.4, 74.3],
+      "lat_range": [
+        24.7,
+        29.2
+      ],
+      "lon_range": [
+        69.4,
+        74.3
+      ],
       "base_elevation": 0,
       "description": "Great Indian Desert with sand dunes, arid scrub, and evaporite salt lakes."
     },
@@ -203,8 +684,14 @@
       "name": "Rann of Kutch",
       "state": "Gujarat",
       "biome": "salt_marsh",
-      "lat_range": [22.8, 24.8],
-      "lon_range": [68.1, 71.7],
+      "lat_range": [
+        22.8,
+        24.8
+      ],
+      "lon_range": [
+        68.1,
+        71.7
+      ],
       "base_elevation": 0,
       "description": "Seasonal salt marsh and tidal flat in northwestern Gujarat."
     },
@@ -212,8 +699,14 @@
       "name": "Aravalli & Mewar Uplands",
       "state": "Rajasthan",
       "biome": "plains_hills",
-      "lat_range": [23.8, 28.0],
-      "lon_range": [73.0, 77.2],
+      "lat_range": [
+        23.8,
+        28.0
+      ],
+      "lon_range": [
+        73.0,
+        77.2
+      ],
       "base_elevation": 1,
       "description": "One of the oldest fold mountain belts in the world, rich in marble and copper."
     },
@@ -221,8 +714,14 @@
       "name": "Punjab-Haryana Plains",
       "state": "Punjab & Haryana",
       "biome": "grassland_wheat",
-      "lat_range": [28.4, 32.4],
-      "lon_range": [73.8, 77.4],
+      "lat_range": [
+        28.4,
+        32.4
+      ],
+      "lon_range": [
+        73.8,
+        77.4
+      ],
       "base_elevation": 0,
       "description": "Fertile Indus-tributary alluvial plains; India's primary breadbasket."
     },
@@ -230,8 +729,14 @@
       "name": "Upper & Middle Gangetic Plain",
       "state": "Uttar Pradesh & Bihar",
       "biome": "grassland_fertile",
-      "lat_range": [24.4, 29.8],
-      "lon_range": [77.0, 87.6],
+      "lat_range": [
+        24.4,
+        29.8
+      ],
+      "lon_range": [
+        77.0,
+        87.6
+      ],
       "base_elevation": 0,
       "description": "Densely populated alluvial basin watered by the Ganga, Yamuna, Ghaghara, and Gandak."
     },
@@ -239,8 +744,14 @@
       "name": "Lower Gangetic Plain & Sundarbans",
       "state": "West Bengal",
       "biome": "wetland_rice",
-      "lat_range": [21.5, 26.8],
-      "lon_range": [85.8, 89.9],
+      "lat_range": [
+        21.5,
+        26.8
+      ],
+      "lon_range": [
+        85.8,
+        89.9
+      ],
       "base_elevation": 0,
       "description": "Lush deltaic plains transitioning into the Sundarbans tidal mangrove forest."
     },
@@ -248,8 +759,14 @@
       "name": "Brahmaputra Valley & NE Hills",
       "state": "Assam, Meghalaya, Nagaland, Manipur, Mizoram, Tripura",
       "biome": "jungle_hills",
-      "lat_range": [22.0, 27.9],
-      "lon_range": [89.8, 96.5],
+      "lat_range": [
+        22.0,
+        27.9
+      ],
+      "lon_range": [
+        89.8,
+        96.5
+      ],
       "base_elevation": 1,
       "description": "High-rainfall valley and Lushai-Naga-Khasi hills with tea gardens and oilfields."
     },
@@ -257,8 +774,14 @@
       "name": "Gujarat Plains & Kathiawar",
       "state": "Gujarat",
       "biome": "plains",
-      "lat_range": [20.2, 24.4],
-      "lon_range": [68.9, 74.4],
+      "lat_range": [
+        20.2,
+        24.4
+      ],
+      "lon_range": [
+        68.9,
+        74.4
+      ],
       "base_elevation": 0,
       "description": "Semi-arid agricultural plains, coastal ports, and cotton/oil producing basins."
     },
@@ -266,8 +789,14 @@
       "name": "Central Highlands & Vindhya-Satpura",
       "state": "Madhya Pradesh",
       "biome": "plains_forest_hills",
-      "lat_range": [21.2, 26.4],
-      "lon_range": [74.2, 82.6],
+      "lat_range": [
+        21.2,
+        26.4
+      ],
+      "lon_range": [
+        74.2,
+        82.6
+      ],
       "base_elevation": 1,
       "description": "Malwa plateau, Narmada-Tapi rift valleys, teak forests, and Panna diamond belt."
     },
@@ -275,8 +804,14 @@
       "name": "Chota Nagpur & Eastern Plateau",
       "state": "Jharkhand, Chhattisgarh & Interior Odisha",
       "biome": "mineral_hills_forest",
-      "lat_range": [18.5, 24.6],
-      "lon_range": [80.8, 87.2],
+      "lat_range": [
+        18.5,
+        24.6
+      ],
+      "lon_range": [
+        80.8,
+        87.2
+      ],
       "base_elevation": 1,
       "description": "India's mineral heartland holding massive Gondwana coal, iron, bauxite, and uranium reserves."
     },
@@ -284,8 +819,14 @@
       "name": "Deccan Trap & Marathwada-Telangana",
       "state": "Maharashtra & Telangana",
       "biome": "plains_hills",
-      "lat_range": [15.8, 21.5],
-      "lon_range": [73.8, 81.0],
+      "lat_range": [
+        15.8,
+        21.5
+      ],
+      "lon_range": [
+        73.8,
+        81.0
+      ],
       "base_elevation": 1,
       "description": "Volcanic basalt plateau famous for black cotton soil (Regur) and Godavari-Krishna basins."
     },
@@ -293,8 +834,14 @@
       "name": "Western Ghats & Konkan-Malabar",
       "state": "Maharashtra, Goa, Karnataka & Kerala Coast",
       "biome": "rainforest_hills",
-      "lat_range": [8.1, 20.5],
-      "lon_range": [72.8, 77.4],
+      "lat_range": [
+        8.1,
+        20.5
+      ],
+      "lon_range": [
+        72.8,
+        77.4
+      ],
       "base_elevation": 2,
       "description": "UNESCO biodiversity hotspot escarpment catching monsoon rains; spice, coffee, and rubber belt."
     },
@@ -302,8 +849,14 @@
       "name": "Southern Deccan & Karnataka Plateau",
       "state": "Karnataka & Rayalaseema",
       "biome": "plains_hills",
-      "lat_range": [11.5, 16.5],
-      "lon_range": [75.2, 79.2],
+      "lat_range": [
+        11.5,
+        16.5
+      ],
+      "lon_range": [
+        75.2,
+        79.2
+      ],
       "base_elevation": 1,
       "description": "Ancient Dharwar craton plateau hosting gold, iron, and high-tech Bengaluru."
     },
@@ -311,8 +864,14 @@
       "name": "Eastern Coast & Deltas",
       "state": "Coastal Odisha, Andhra Pradesh & Tamil Nadu",
       "biome": "grassland_coast",
-      "lat_range": [8.1, 21.6],
-      "lon_range": [77.5, 87.4],
+      "lat_range": [
+        8.1,
+        21.6
+      ],
+      "lon_range": [
+        77.5,
+        87.4
+      ],
       "base_elevation": 0,
       "description": "Fertile Mahanadi, Godavari, Krishna, and Kaveri deltas along the Bay of Bengal."
     }
@@ -323,9 +882,58 @@
       "length_km": 2525,
       "basin_note": "Originates at Gangotri Glacier (Uttarakhand); flows across UP, Bihar, WB to Bay of Bengal.",
       "waypoints": [
-        [30.98, 78.92], [30.12, 78.29], [29.40, 78.05], [27.40, 79.60],
-        [26.45, 80.35], [25.43, 81.85], [25.32, 83.01], [25.60, 85.14],
-        [25.25, 87.00], [24.80, 87.92], [23.40, 88.40], [22.57, 88.36], [21.75, 88.15]
+        [
+          30.98,
+          78.92
+        ],
+        [
+          30.12,
+          78.29
+        ],
+        [
+          29.4,
+          78.05
+        ],
+        [
+          27.4,
+          79.6
+        ],
+        [
+          26.45,
+          80.35
+        ],
+        [
+          25.43,
+          81.85
+        ],
+        [
+          25.32,
+          83.01
+        ],
+        [
+          25.6,
+          85.14
+        ],
+        [
+          25.25,
+          87.0
+        ],
+        [
+          24.8,
+          87.92
+        ],
+        [
+          23.4,
+          88.4
+        ],
+        [
+          22.57,
+          88.36
+        ],
+        [
+          21.75,
+          88.15
+        ]
       ]
     },
     {
@@ -333,8 +941,30 @@
       "length_km": 1376,
       "basin_note": "Originates at Yamunotri; passes Delhi and Agra before Triveni Sangam at Prayagraj.",
       "waypoints": [
-        [31.01, 78.45], [30.35, 77.60], [28.61, 77.23], [27.18, 78.02],
-        [26.45, 79.20], [25.43, 81.85]
+        [
+          31.01,
+          78.45
+        ],
+        [
+          30.35,
+          77.6
+        ],
+        [
+          28.61,
+          77.23
+        ],
+        [
+          27.18,
+          78.02
+        ],
+        [
+          26.45,
+          79.2
+        ],
+        [
+          25.43,
+          81.85
+        ]
       ]
     },
     {
@@ -342,7 +972,22 @@
       "length_km": 3180,
       "basin_note": "Flows northwest through Ladakh between Karakoram and Zanskar ranges past Leh.",
       "waypoints": [
-        [32.95, 79.25], [34.15, 77.58], [34.60, 76.10], [35.45, 74.70]
+        [
+          32.95,
+          79.25
+        ],
+        [
+          34.15,
+          77.58
+        ],
+        [
+          34.6,
+          76.1
+        ],
+        [
+          35.45,
+          74.7
+        ]
       ]
     },
     {
@@ -350,7 +995,26 @@
       "length_km": 1450,
       "basin_note": "Enters Himachal via Shipki La and irrigates Punjab plains.",
       "waypoints": [
-        [31.80, 78.75], [31.38, 77.20], [31.00, 76.45], [31.15, 74.95], [30.35, 74.10]
+        [
+          31.8,
+          78.75
+        ],
+        [
+          31.38,
+          77.2
+        ],
+        [
+          31.0,
+          76.45
+        ],
+        [
+          31.15,
+          74.95
+        ],
+        [
+          30.35,
+          74.1
+        ]
       ]
     },
     {
@@ -358,8 +1022,34 @@
       "length_km": 2900,
       "basin_note": "Enters Arunachal as Siang, sweeps through Assam valley past Guwahati.",
       "waypoints": [
-        [29.10, 95.30], [28.05, 95.35], [27.47, 94.91], [26.75, 93.80],
-        [26.18, 91.75], [26.02, 89.95], [25.25, 89.70]
+        [
+          29.1,
+          95.3
+        ],
+        [
+          28.05,
+          95.35
+        ],
+        [
+          27.47,
+          94.91
+        ],
+        [
+          26.75,
+          93.8
+        ],
+        [
+          26.18,
+          91.75
+        ],
+        [
+          26.02,
+          89.95
+        ],
+        [
+          25.25,
+          89.7
+        ]
       ]
     },
     {
@@ -367,8 +1057,30 @@
       "length_km": 1312,
       "basin_note": "Rises at Amarkantak Plateau; flows west through a rift valley to Gulf of Khambhat.",
       "waypoints": [
-        [22.67, 81.75], [23.16, 79.93], [22.75, 77.72], [22.18, 76.15],
-        [21.85, 73.70], [21.70, 72.60]
+        [
+          22.67,
+          81.75
+        ],
+        [
+          23.16,
+          79.93
+        ],
+        [
+          22.75,
+          77.72
+        ],
+        [
+          22.18,
+          76.15
+        ],
+        [
+          21.85,
+          73.7
+        ],
+        [
+          21.7,
+          72.6
+        ]
       ]
     },
     {
@@ -376,7 +1088,22 @@
       "length_km": 724,
       "basin_note": "Rises at Multai in Satpura Range; flows west past Surat into Arabian Sea.",
       "waypoints": [
-        [21.77, 78.25], [21.30, 76.23], [21.17, 74.30], [21.17, 72.78]
+        [
+          21.77,
+          78.25
+        ],
+        [
+          21.3,
+          76.23
+        ],
+        [
+          21.17,
+          74.3
+        ],
+        [
+          21.17,
+          72.78
+        ]
       ]
     },
     {
@@ -384,7 +1111,26 @@
       "length_km": 858,
       "basin_note": "Rises in Chhattisgarh highlands; forms fertile Odisha delta near Cuttack and Paradip.",
       "waypoints": [
-        [20.25, 81.92], [21.45, 82.90], [21.47, 83.98], [20.46, 85.88], [20.29, 86.71]
+        [
+          20.25,
+          81.92
+        ],
+        [
+          21.45,
+          82.9
+        ],
+        [
+          21.47,
+          83.98
+        ],
+        [
+          20.46,
+          85.88
+        ],
+        [
+          20.29,
+          86.71
+        ]
       ]
     },
     {
@@ -392,8 +1138,34 @@
       "length_km": 1465,
       "basin_note": "Dakshin Ganga; rises at Trimbakeshwar (Nashik) and flows across Deccan to Rajahmundry delta.",
       "waypoints": [
-        [19.93, 73.53], [19.45, 75.50], [18.95, 77.80], [18.75, 79.55],
-        [17.70, 80.90], [16.98, 81.78], [16.50, 82.15]
+        [
+          19.93,
+          73.53
+        ],
+        [
+          19.45,
+          75.5
+        ],
+        [
+          18.95,
+          77.8
+        ],
+        [
+          18.75,
+          79.55
+        ],
+        [
+          17.7,
+          80.9
+        ],
+        [
+          16.98,
+          81.78
+        ],
+        [
+          16.5,
+          82.15
+        ]
       ]
     },
     {
@@ -401,8 +1173,30 @@
       "length_km": 1400,
       "basin_note": "Rises at Mahabaleshwar in Western Ghats; crosses Karnataka, Telangana, and Andhra Pradesh.",
       "waypoints": [
-        [17.92, 73.66], [16.80, 75.20], [16.25, 77.35], [16.08, 78.88],
-        [16.51, 80.65], [15.74, 80.92]
+        [
+          17.92,
+          73.66
+        ],
+        [
+          16.8,
+          75.2
+        ],
+        [
+          16.25,
+          77.35
+        ],
+        [
+          16.08,
+          78.88
+        ],
+        [
+          16.51,
+          80.65
+        ],
+        [
+          15.74,
+          80.92
+        ]
       ]
     },
     {
@@ -410,7 +1204,26 @@
       "length_km": 805,
       "basin_note": "Rises at Talakaveri (Kodagu); nourishes Mysuru plateau and Thanjavur rice bowl.",
       "waypoints": [
-        [12.39, 75.49], [12.42, 76.69], [11.45, 77.72], [10.80, 78.69], [11.14, 79.85]
+        [
+          12.39,
+          75.49
+        ],
+        [
+          12.42,
+          76.69
+        ],
+        [
+          11.45,
+          77.72
+        ],
+        [
+          10.8,
+          78.69
+        ],
+        [
+          11.14,
+          79.85
+        ]
       ]
     }
   ],
@@ -419,7 +1232,7 @@
       "name": "New Delhi",
       "state": "Delhi (NCT)",
       "lat": 28.6139,
-      "lon": 77.2090,
+      "lon": 77.209,
       "population_2011": 16349831,
       "is_capital": true,
       "era": "Ancient (Indraprastha) / Modern Capital",
@@ -428,7 +1241,7 @@
     {
       "name": "Mumbai",
       "state": "Maharashtra",
-      "lat": 19.0760,
+      "lat": 19.076,
       "lon": 72.8777,
       "population_2011": 18394912,
       "is_capital": false,
@@ -468,7 +1281,7 @@
     {
       "name": "Hyderabad",
       "state": "Telangana",
-      "lat": 17.3850,
+      "lat": 17.385,
       "lon": 78.4867,
       "population_2011": 7677018,
       "is_capital": false,
@@ -618,7 +1431,7 @@
     {
       "name": "Amritsar",
       "state": "Punjab",
-      "lat": 31.6340,
+      "lat": 31.634,
       "lon": 74.8723,
       "population_2011": 1159227,
       "is_capital": false,
@@ -718,8 +1531,8 @@
     {
       "name": "Jammu",
       "state": "Jammu and Kashmir",
-      "lat": 32.7300,
-      "lon": 74.8700,
+      "lat": 32.73,
+      "lon": 74.87,
       "population_2011": 951373,
       "is_capital": false,
       "era": "Winter Capital / Shivalik Gateway",
@@ -738,8 +1551,8 @@
     {
       "name": "Dehradun",
       "state": "Uttarakhand",
-      "lat": 30.3180,
-      "lon": 78.0290,
+      "lat": 30.318,
+      "lon": 78.029,
       "population_2011": 578420,
       "is_capital": false,
       "era": "Doon Valley Capital",
@@ -789,7 +1602,7 @@
       "name": "Vijayawada",
       "state": "Andhra Pradesh",
       "lat": 16.5062,
-      "lon": 80.6480,
+      "lon": 80.648,
       "population_2011": 1476931,
       "is_capital": false,
       "era": "Krishna River Delta Hub",
@@ -809,7 +1622,7 @@
       "name": "Mangaluru",
       "state": "Karnataka",
       "lat": 12.9141,
-      "lon": 74.8560,
+      "lon": 74.856,
       "population_2011": 619664,
       "is_capital": false,
       "era": "Canara Maritime Port",
@@ -858,8 +1671,8 @@
     {
       "name": "Itanagar",
       "state": "Arunachal Pradesh",
-      "lat": 27.1000,
-      "lon": 93.6200,
+      "lat": 27.1,
+      "lon": 93.62,
       "population_2011": 59490,
       "is_capital": false,
       "era": "Eastern Frontier Capital",
@@ -868,8 +1681,8 @@
     {
       "name": "Imphal",
       "state": "Manipur",
-      "lat": 24.8170,
-      "lon": 93.9360,
+      "lat": 24.817,
+      "lon": 93.936,
       "population_2011": 418739,
       "is_capital": false,
       "era": "Ancient Kangla Capital",
@@ -878,8 +1691,8 @@
     {
       "name": "Kohima",
       "state": "Nagaland",
-      "lat": 25.6650,
-      "lon": 94.1000,
+      "lat": 25.665,
+      "lon": 94.1,
       "population_2011": 99039,
       "is_capital": false,
       "era": "Naga Hills Capital",
@@ -908,8 +1721,8 @@
     {
       "name": "Kavaratti",
       "state": "Lakshadweep",
-      "lat": 10.5700,
-      "lon": 72.6400,
+      "lat": 10.57,
+      "lon": 72.64,
       "population_2011": 11210,
       "is_capital": false,
       "era": "Coral Atoll Capital",
@@ -917,67 +1730,446 @@
     }
   ],
   "resources": [
-    {"name": "Iron", "category": "strategic", "lat": 18.70, "lon": 81.24, "place": "Bailadila, Chhattisgarh", "note": "One of India's richest high-grade hematite iron ore deposits (GSI)."},
-    {"name": "Iron", "category": "strategic", "lat": 22.15, "lon": 85.48, "place": "Noamundi-Singhbhum, Jharkhand", "note": "Historic Singhbhum iron ore belt feeding eastern steel plants."},
-    {"name": "Iron", "category": "strategic", "lat": 21.63, "lon": 85.58, "place": "Keonjhar, Odisha", "note": "Major share of India's iron ore reserves and annual output."},
-    {"name": "Iron", "category": "strategic", "lat": 15.14, "lon": 76.92, "place": "Ballari-Hospet, Karnataka", "note": "Sandur-Hospet Dharwar iron ore belt."},
-
-    {"name": "Coal", "category": "strategic", "lat": 23.74, "lon": 86.41, "place": "Jharia, Jharkhand", "note": "India's premier coking coal reserve in the Damodar valley."},
-    {"name": "Coal", "category": "strategic", "lat": 20.95, "lon": 85.22, "place": "Talcher, Odisha", "note": "Massive Gondwana thermal coalfield in Angul district."},
-    {"name": "Coal", "category": "strategic", "lat": 22.36, "lon": 82.75, "place": "Korba, Chhattisgarh", "note": "Major power-grade coal basin in central-eastern India."},
-    {"name": "Coal", "category": "strategic", "lat": 24.19, "lon": 82.67, "place": "Singrauli, Madhya Pradesh", "note": "Thick Gondwana coal seams powering northern thermal plants."},
-    {"name": "Coal", "category": "strategic", "lat": 23.61, "lon": 87.12, "place": "Raniganj, West Bengal", "note": "Oldest coal mining belt in India (since 1774)."},
-
-    {"name": "Oil", "category": "strategic", "lat": 19.42, "lon": 71.35, "place": "Mumbai High (Offshore), Maharashtra", "note": "India's largest offshore petroleum & gas field in the Arabian Sea."},
-    {"name": "Oil", "category": "strategic", "lat": 27.39, "lon": 95.62, "place": "Digboi, Assam", "note": "Asia's oldest continuously producing oilfield (1901 refinery)."},
-    {"name": "Oil", "category": "strategic", "lat": 25.75, "lon": 71.39, "place": "Barmer Basin, Rajasthan", "note": "Mangala-Bhagyam-Aishwarya onshore crude oil fields."},
-    {"name": "Oil", "category": "strategic", "lat": 21.63, "lon": 73.01, "place": "Ankleshwar, Gujarat", "note": "Major onshore Cambay Basin oil & gas field."},
-    {"name": "Oil", "category": "strategic", "lat": 16.45, "lon": 82.35, "place": "Krishna-Godavari Basin (Offshore), AP", "note": "Deepwater natural gas and hydrocarbon reserve in Bay of Bengal."},
-
-    {"name": "Uranium", "category": "strategic", "lat": 22.65, "lon": 86.35, "place": "Jaduguda, Jharkhand", "note": "India's first operational underground uranium mine (Singhbhum Shear Zone)."},
-    {"name": "Uranium", "category": "strategic", "lat": 14.32, "lon": 78.26, "place": "Tummalapalle, Andhra Pradesh", "note": "One of the world's largest carbonate-hosted uranium deposits (Kadapa basin)."},
-    {"name": "Uranium", "category": "strategic", "lat": 25.32, "lon": 91.22, "place": "Domiasiat, Meghalaya", "note": "Sandstone-hosted uranium occurrence on the Meghalaya plateau."},
-
-    {"name": "Aluminum", "category": "strategic", "lat": 18.85, "lon": 82.97, "place": "Panchpatmali (Koraput), Odisha", "note": "Largest single bauxite deposit in India (GSI/NALCO)."},
-    {"name": "Lithium", "category": "strategic", "lat": 33.15, "lon": 74.83, "place": "Salal-Haimana (Reasi), J&K", "note": "Landmark GSI discovery of inferred lithium resources in the Himalayas."},
-    {"name": "Copper", "category": "strategic", "lat": 28.00, "lon": 75.79, "place": "Khetri, Rajasthan", "note": "Historic Aravalli copper belt mined since the Indus Valley / Vedic era."},
-    {"name": "Copper", "category": "strategic", "lat": 22.02, "lon": 80.71, "place": "Malanjkhand, Madhya Pradesh", "note": "India's largest single open-cast copper deposit."},
-    {"name": "Horses", "category": "strategic", "lat": 26.28, "lon": 73.02, "place": "Marwar (Jodhpur), Rajasthan", "note": "Home of the famed Marwari warhorse breed."},
-    {"name": "Horses", "category": "strategic", "lat": 22.30, "lon": 70.80, "place": "Kathiawar, Gujarat", "note": "Home of the indigenous Kathiawari cavalry breed."},
-    {"name": "Niter", "category": "strategic", "lat": 26.12, "lon": 85.39, "place": "Tirhut-Vaishali, Bihar", "note": "Historic Indo-Gangetic saltpeter (potassium nitrate) belt."},
-
-    {"name": "Spices", "category": "luxury", "lat": 9.85, "lon": 77.10, "place": "Idukki Cardamom Hills, Kerala", "note": "World-renowned Malabar black pepper & cardamom heartland."},
-    {"name": "Spices", "category": "luxury", "lat": 16.31, "lon": 80.44, "place": "Guntur, Andhra Pradesh", "note": "Major global hub for chillies and turmeric."},
-    {"name": "Tea", "category": "luxury", "lat": 27.47, "lon": 94.91, "place": "Upper Assam (Dibrugarh), Assam", "note": "Single largest tea-growing region in the world."},
-    {"name": "Tea", "category": "luxury", "lat": 27.04, "lon": 88.26, "place": "Darjeeling, West Bengal", "note": "High-altitude Himalayan tea renowned worldwide."},
-    {"name": "Coffee", "category": "luxury", "lat": 13.32, "lon": 75.77, "place": "Chikmagalur, Karnataka", "note": "Birthplace of Indian coffee cultivation in the Western Ghats."},
-    {"name": "Silk", "category": "luxury", "lat": 12.30, "lon": 76.64, "place": "Mysuru-Ramanagara, Karnataka", "note": "India's largest mulberry silk belt."},
-    {"name": "Silk", "category": "luxury", "lat": 12.83, "lon": 79.70, "place": "Kanchipuram, Tamil Nadu", "note": "Historic temple silk weaving capital."},
-    {"name": "Cotton", "category": "luxury", "lat": 20.70, "lon": 77.00, "place": "Akola-Vidarbha, Maharashtra", "note": "Fertile Deccan black regur soil cotton belt."},
-    {"name": "Cotton", "category": "luxury", "lat": 22.30, "lon": 71.60, "place": "Surendranagar, Gujarat", "note": "Leading cotton-producing zone of western India."},
-    {"name": "Diamonds", "category": "luxury", "lat": 24.72, "lon": 80.19, "place": "Panna, Madhya Pradesh", "note": "India's active kimberlite diamond belt."},
-    {"name": "Marble", "category": "luxury", "lat": 27.04, "lon": 74.72, "place": "Makrana, Rajasthan", "note": "Famed pure white marble used in the Taj Mahal."},
-    {"name": "Salt", "category": "luxury", "lat": 23.85, "lon": 69.75, "place": "Great Rann of Kutch, Gujarat", "note": "India's premier marine and desert salt pans."},
-    {"name": "Gems", "category": "luxury", "lat": 26.85, "lon": 75.00, "place": "Sambhar-Jaipur Belt, Rajasthan", "note": "Gem cutting, garnet & emerald craft center."},
-    {"name": "Pearls", "category": "luxury", "lat": 8.76, "lon": 78.30, "place": "Gulf of Mannar (Thoothukudi), Tamil Nadu", "note": "Historic pearl fishery coast of southern India."},
-    {"name": "Sugar", "category": "luxury", "lat": 29.47, "lon": 77.70, "place": "Muzaffarnagar, Uttar Pradesh", "note": "Heart of the Upper Doab sugarcane belt."},
-    {"name": "Sugar", "category": "luxury", "lat": 16.70, "lon": 74.24, "place": "Kolhapur, Maharashtra", "note": "High-recovery tropical sugarcane belt."},
-
-    {"name": "Rice", "category": "bonus", "lat": 23.23, "lon": 87.86, "place": "Bardhaman, West Bengal", "note": "Granary of Bengal in the fertile Gangetic delta."},
-    {"name": "Rice", "category": "bonus", "lat": 10.79, "lon": 79.14, "place": "Thanjavur (Kaveri Delta), Tamil Nadu", "note": "Ancient Rice Bowl of South India."},
-    {"name": "Rice", "category": "bonus", "lat": 16.54, "lon": 81.52, "place": "West Godavari, Andhra Pradesh", "note": "High-yield deltaic paddy belt."},
-    {"name": "Rice", "category": "bonus", "lat": 21.45, "lon": 83.97, "place": "Sambalpur-Hirakud, Odisha", "note": "Irrigated Mahanadi rice valley."},
-    {"name": "Wheat", "category": "bonus", "lat": 30.90, "lon": 75.86, "place": "Ludhiana, Punjab", "note": "Heartland of India's Green Revolution wheat belt."},
-    {"name": "Wheat", "category": "bonus", "lat": 29.69, "lon": 76.99, "place": "Karnal, Haryana", "note": "Premier wheat and basmati research & cultivation zone."},
-    {"name": "Wheat", "category": "bonus", "lat": 23.18, "lon": 75.78, "place": "Ujjain-Malwa, Madhya Pradesh", "note": "Sharbati wheat plateau of central India."},
-    {"name": "Cattle", "category": "bonus", "lat": 22.56, "lon": 72.93, "place": "Anand, Gujarat", "note": "White Revolution dairy capital of India."},
-    {"name": "Cattle", "category": "bonus", "lat": 28.89, "lon": 76.60, "place": "Rohtak, Haryana", "note": "Murrah dairy belt of northern India."},
-    {"name": "Fish", "category": "bonus", "lat": 17.10, "lon": 73.15, "place": "Ratnagiri Coast, Maharashtra", "note": "Rich Arabian Sea pelagic fishery."},
-    {"name": "Fish", "category": "bonus", "lat": 10.90, "lon": 75.85, "place": "Malabar Coast, Kerala", "note": "Nutrient-rich monsoon upwelling fishery."},
-    {"name": "Fish", "category": "bonus", "lat": 19.65, "lon": 85.45, "place": "Chilika Coast, Odisha", "note": "Brackish & marine coastal fishery."},
-    {"name": "Fish", "category": "bonus", "lat": 11.40, "lon": 92.95, "place": "Andaman Waters", "note": "Coral reef & oceanic tuna fishery."},
-    {"name": "Bananas", "category": "bonus", "lat": 21.00, "lon": 75.56, "place": "Jalgaon, Maharashtra", "note": "India's largest banana-producing district."},
-    {"name": "Stone", "category": "bonus", "lat": 21.80, "lon": 80.19, "place": "Balaghat, Madhya Pradesh", "note": "Core of the central Indian manganese & stone belt."}
+    {
+      "name": "Iron",
+      "category": "strategic",
+      "lat": 18.7,
+      "lon": 81.24,
+      "place": "Bailadila, Chhattisgarh",
+      "note": "One of India's richest high-grade hematite iron ore deposits (GSI)."
+    },
+    {
+      "name": "Iron",
+      "category": "strategic",
+      "lat": 22.15,
+      "lon": 85.48,
+      "place": "Noamundi-Singhbhum, Jharkhand",
+      "note": "Historic Singhbhum iron ore belt feeding eastern steel plants."
+    },
+    {
+      "name": "Iron",
+      "category": "strategic",
+      "lat": 21.63,
+      "lon": 85.58,
+      "place": "Keonjhar, Odisha",
+      "note": "Major share of India's iron ore reserves and annual output."
+    },
+    {
+      "name": "Iron",
+      "category": "strategic",
+      "lat": 15.14,
+      "lon": 76.92,
+      "place": "Ballari-Hospet, Karnataka",
+      "note": "Sandur-Hospet Dharwar iron ore belt."
+    },
+    {
+      "name": "Coal",
+      "category": "strategic",
+      "lat": 23.74,
+      "lon": 86.41,
+      "place": "Jharia, Jharkhand",
+      "note": "India's premier coking coal reserve in the Damodar valley."
+    },
+    {
+      "name": "Coal",
+      "category": "strategic",
+      "lat": 20.95,
+      "lon": 85.22,
+      "place": "Talcher, Odisha",
+      "note": "Massive Gondwana thermal coalfield in Angul district."
+    },
+    {
+      "name": "Coal",
+      "category": "strategic",
+      "lat": 22.36,
+      "lon": 82.75,
+      "place": "Korba, Chhattisgarh",
+      "note": "Major power-grade coal basin in central-eastern India."
+    },
+    {
+      "name": "Coal",
+      "category": "strategic",
+      "lat": 24.19,
+      "lon": 82.67,
+      "place": "Singrauli, Madhya Pradesh",
+      "note": "Thick Gondwana coal seams powering northern thermal plants."
+    },
+    {
+      "name": "Coal",
+      "category": "strategic",
+      "lat": 23.61,
+      "lon": 87.12,
+      "place": "Raniganj, West Bengal",
+      "note": "Oldest coal mining belt in India (since 1774)."
+    },
+    {
+      "name": "Oil",
+      "category": "strategic",
+      "lat": 19.42,
+      "lon": 71.35,
+      "place": "Mumbai High (Offshore), Maharashtra",
+      "note": "India's largest offshore petroleum & gas field in the Arabian Sea."
+    },
+    {
+      "name": "Oil",
+      "category": "strategic",
+      "lat": 27.39,
+      "lon": 95.62,
+      "place": "Digboi, Assam",
+      "note": "Asia's oldest continuously producing oilfield (1901 refinery)."
+    },
+    {
+      "name": "Oil",
+      "category": "strategic",
+      "lat": 25.75,
+      "lon": 71.39,
+      "place": "Barmer Basin, Rajasthan",
+      "note": "Mangala-Bhagyam-Aishwarya onshore crude oil fields."
+    },
+    {
+      "name": "Oil",
+      "category": "strategic",
+      "lat": 21.63,
+      "lon": 73.01,
+      "place": "Ankleshwar, Gujarat",
+      "note": "Major onshore Cambay Basin oil & gas field."
+    },
+    {
+      "name": "Oil",
+      "category": "strategic",
+      "lat": 16.45,
+      "lon": 82.35,
+      "place": "Krishna-Godavari Basin (Offshore), AP",
+      "note": "Deepwater natural gas and hydrocarbon reserve in Bay of Bengal."
+    },
+    {
+      "name": "Uranium",
+      "category": "strategic",
+      "lat": 22.65,
+      "lon": 86.35,
+      "place": "Jaduguda, Jharkhand",
+      "note": "India's first operational underground uranium mine (Singhbhum Shear Zone)."
+    },
+    {
+      "name": "Uranium",
+      "category": "strategic",
+      "lat": 14.32,
+      "lon": 78.26,
+      "place": "Tummalapalle, Andhra Pradesh",
+      "note": "One of the world's largest carbonate-hosted uranium deposits (Kadapa basin)."
+    },
+    {
+      "name": "Uranium",
+      "category": "strategic",
+      "lat": 25.32,
+      "lon": 91.22,
+      "place": "Domiasiat, Meghalaya",
+      "note": "Sandstone-hosted uranium occurrence on the Meghalaya plateau."
+    },
+    {
+      "name": "Aluminum",
+      "category": "strategic",
+      "lat": 18.85,
+      "lon": 82.97,
+      "place": "Panchpatmali (Koraput), Odisha",
+      "note": "Largest single bauxite deposit in India (GSI/NALCO)."
+    },
+    {
+      "name": "Lithium",
+      "category": "strategic",
+      "lat": 33.15,
+      "lon": 74.83,
+      "place": "Salal-Haimana (Reasi), J&K",
+      "note": "Landmark GSI discovery of inferred lithium resources in the Himalayas."
+    },
+    {
+      "name": "Copper",
+      "category": "strategic",
+      "lat": 28.0,
+      "lon": 75.79,
+      "place": "Khetri, Rajasthan",
+      "note": "Historic Aravalli copper belt mined since the Indus Valley / Vedic era."
+    },
+    {
+      "name": "Copper",
+      "category": "strategic",
+      "lat": 22.02,
+      "lon": 80.71,
+      "place": "Malanjkhand, Madhya Pradesh",
+      "note": "India's largest single open-cast copper deposit."
+    },
+    {
+      "name": "Horses",
+      "category": "strategic",
+      "lat": 26.28,
+      "lon": 73.02,
+      "place": "Marwar (Jodhpur), Rajasthan",
+      "note": "Home of the famed Marwari warhorse breed."
+    },
+    {
+      "name": "Horses",
+      "category": "strategic",
+      "lat": 22.3,
+      "lon": 70.8,
+      "place": "Kathiawar, Gujarat",
+      "note": "Home of the indigenous Kathiawari cavalry breed."
+    },
+    {
+      "name": "Niter",
+      "category": "strategic",
+      "lat": 26.12,
+      "lon": 85.39,
+      "place": "Tirhut-Vaishali, Bihar",
+      "note": "Historic Indo-Gangetic saltpeter (potassium nitrate) belt."
+    },
+    {
+      "name": "Spices",
+      "category": "luxury",
+      "lat": 9.85,
+      "lon": 77.1,
+      "place": "Idukki Cardamom Hills, Kerala",
+      "note": "World-renowned Malabar black pepper & cardamom heartland."
+    },
+    {
+      "name": "Spices",
+      "category": "luxury",
+      "lat": 16.31,
+      "lon": 80.44,
+      "place": "Guntur, Andhra Pradesh",
+      "note": "Major global hub for chillies and turmeric."
+    },
+    {
+      "name": "Tea",
+      "category": "luxury",
+      "lat": 27.47,
+      "lon": 94.91,
+      "place": "Upper Assam (Dibrugarh), Assam",
+      "note": "Single largest tea-growing region in the world."
+    },
+    {
+      "name": "Tea",
+      "category": "luxury",
+      "lat": 27.04,
+      "lon": 88.26,
+      "place": "Darjeeling, West Bengal",
+      "note": "High-altitude Himalayan tea renowned worldwide."
+    },
+    {
+      "name": "Coffee",
+      "category": "luxury",
+      "lat": 13.32,
+      "lon": 75.77,
+      "place": "Chikmagalur, Karnataka",
+      "note": "Birthplace of Indian coffee cultivation in the Western Ghats."
+    },
+    {
+      "name": "Silk",
+      "category": "luxury",
+      "lat": 12.3,
+      "lon": 76.64,
+      "place": "Mysuru-Ramanagara, Karnataka",
+      "note": "India's largest mulberry silk belt."
+    },
+    {
+      "name": "Silk",
+      "category": "luxury",
+      "lat": 12.83,
+      "lon": 79.7,
+      "place": "Kanchipuram, Tamil Nadu",
+      "note": "Historic temple silk weaving capital."
+    },
+    {
+      "name": "Cotton",
+      "category": "luxury",
+      "lat": 20.7,
+      "lon": 77.0,
+      "place": "Akola-Vidarbha, Maharashtra",
+      "note": "Fertile Deccan black regur soil cotton belt."
+    },
+    {
+      "name": "Cotton",
+      "category": "luxury",
+      "lat": 22.3,
+      "lon": 71.6,
+      "place": "Surendranagar, Gujarat",
+      "note": "Leading cotton-producing zone of western India."
+    },
+    {
+      "name": "Diamonds",
+      "category": "luxury",
+      "lat": 24.72,
+      "lon": 80.19,
+      "place": "Panna, Madhya Pradesh",
+      "note": "India's active kimberlite diamond belt."
+    },
+    {
+      "name": "Marble",
+      "category": "luxury",
+      "lat": 27.04,
+      "lon": 74.72,
+      "place": "Makrana, Rajasthan",
+      "note": "Famed pure white marble used in the Taj Mahal."
+    },
+    {
+      "name": "Salt",
+      "category": "luxury",
+      "lat": 23.85,
+      "lon": 69.75,
+      "place": "Great Rann of Kutch, Gujarat",
+      "note": "India's premier marine and desert salt pans."
+    },
+    {
+      "name": "Gems",
+      "category": "luxury",
+      "lat": 26.85,
+      "lon": 75.0,
+      "place": "Sambhar-Jaipur Belt, Rajasthan",
+      "note": "Gem cutting, garnet & emerald craft center."
+    },
+    {
+      "name": "Pearls",
+      "category": "luxury",
+      "lat": 8.76,
+      "lon": 78.3,
+      "place": "Gulf of Mannar (Thoothukudi), Tamil Nadu",
+      "note": "Historic pearl fishery coast of southern India."
+    },
+    {
+      "name": "Sugar",
+      "category": "luxury",
+      "lat": 29.47,
+      "lon": 77.7,
+      "place": "Muzaffarnagar, Uttar Pradesh",
+      "note": "Heart of the Upper Doab sugarcane belt."
+    },
+    {
+      "name": "Sugar",
+      "category": "luxury",
+      "lat": 16.7,
+      "lon": 74.24,
+      "place": "Kolhapur, Maharashtra",
+      "note": "High-recovery tropical sugarcane belt."
+    },
+    {
+      "name": "Rice",
+      "category": "bonus",
+      "lat": 23.23,
+      "lon": 87.86,
+      "place": "Bardhaman, West Bengal",
+      "note": "Granary of Bengal in the fertile Gangetic delta."
+    },
+    {
+      "name": "Rice",
+      "category": "bonus",
+      "lat": 10.79,
+      "lon": 79.14,
+      "place": "Thanjavur (Kaveri Delta), Tamil Nadu",
+      "note": "Ancient Rice Bowl of South India."
+    },
+    {
+      "name": "Rice",
+      "category": "bonus",
+      "lat": 16.54,
+      "lon": 81.52,
+      "place": "West Godavari, Andhra Pradesh",
+      "note": "High-yield deltaic paddy belt."
+    },
+    {
+      "name": "Rice",
+      "category": "bonus",
+      "lat": 21.45,
+      "lon": 83.97,
+      "place": "Sambalpur-Hirakud, Odisha",
+      "note": "Irrigated Mahanadi rice valley."
+    },
+    {
+      "name": "Wheat",
+      "category": "bonus",
+      "lat": 30.9,
+      "lon": 75.86,
+      "place": "Ludhiana, Punjab",
+      "note": "Heartland of India's Green Revolution wheat belt."
+    },
+    {
+      "name": "Wheat",
+      "category": "bonus",
+      "lat": 29.69,
+      "lon": 76.99,
+      "place": "Karnal, Haryana",
+      "note": "Premier wheat and basmati research & cultivation zone."
+    },
+    {
+      "name": "Wheat",
+      "category": "bonus",
+      "lat": 23.18,
+      "lon": 75.78,
+      "place": "Ujjain-Malwa, Madhya Pradesh",
+      "note": "Sharbati wheat plateau of central India."
+    },
+    {
+      "name": "Cattle",
+      "category": "bonus",
+      "lat": 22.56,
+      "lon": 72.93,
+      "place": "Anand, Gujarat",
+      "note": "White Revolution dairy capital of India."
+    },
+    {
+      "name": "Cattle",
+      "category": "bonus",
+      "lat": 28.89,
+      "lon": 76.6,
+      "place": "Rohtak, Haryana",
+      "note": "Murrah dairy belt of northern India."
+    },
+    {
+      "name": "Fish",
+      "category": "bonus",
+      "lat": 17.1,
+      "lon": 73.15,
+      "place": "Ratnagiri Coast, Maharashtra",
+      "note": "Rich Arabian Sea pelagic fishery."
+    },
+    {
+      "name": "Fish",
+      "category": "bonus",
+      "lat": 10.9,
+      "lon": 75.85,
+      "place": "Malabar Coast, Kerala",
+      "note": "Nutrient-rich monsoon upwelling fishery."
+    },
+    {
+      "name": "Fish",
+      "category": "bonus",
+      "lat": 19.65,
+      "lon": 85.45,
+      "place": "Chilika Coast, Odisha",
+      "note": "Brackish & marine coastal fishery."
+    },
+    {
+      "name": "Fish",
+      "category": "bonus",
+      "lat": 11.4,
+      "lon": 92.95,
+      "place": "Andaman Waters",
+      "note": "Coral reef & oceanic tuna fishery."
+    },
+    {
+      "name": "Bananas",
+      "category": "bonus",
+      "lat": 21.0,
+      "lon": 75.56,
+      "place": "Jalgaon, Maharashtra",
+      "note": "India's largest banana-producing district."
+    },
+    {
+      "name": "Stone",
+      "category": "bonus",
+      "lat": 21.8,
+      "lon": 80.19,
+      "place": "Balaghat, Madhya Pradesh",
+      "note": "Core of the central Indian manganese & stone belt."
+    }
   ],
   "natural_wonders": [
     {
@@ -986,7 +2178,11 @@
       "lat": 27.7025,
       "lon": 88.1475,
       "elevation_m": 8586,
-      "yields": {"faith": 2, "culture": 2, "science": 1},
+      "yields": {
+        "faith": 2,
+        "culture": 2,
+        "science": 1
+      },
       "description": "3rd highest mountain on Earth (8,586 m). Sacred guardian peak of Sikkim."
     },
     {
@@ -995,16 +2191,24 @@
       "lat": 21.84,
       "lon": 88.88,
       "elevation_m": 2,
-      "yields": {"food": 2, "science": 2, "culture": 1},
+      "yields": {
+        "food": 2,
+        "science": 2,
+        "culture": 1
+      },
       "description": "World's largest tidal mangrove forest and Royal Bengal Tiger habitat."
     },
     {
       "name": "Thar Great Dunes",
       "state": "Rajasthan",
       "lat": 26.92,
-      "lon": 70.60,
+      "lon": 70.6,
       "elevation_m": 200,
-      "yields": {"gold": 2, "faith": 1, "culture": 1},
+      "yields": {
+        "gold": 2,
+        "faith": 1,
+        "culture": 1
+      },
       "description": "Golden Sam sand dunes of Jaisalmer along the ancient Silk Road spice spur."
     },
     {
@@ -1013,7 +2217,11 @@
       "lat": 10.17,
       "lon": 77.06,
       "elevation_m": 2695,
-      "yields": {"science": 2, "food": 1, "production": 1},
+      "yields": {
+        "science": 2,
+        "food": 1,
+        "production": 1
+      },
       "description": "UNESCO biodiversity hotspot older than the Himalayas; monsoonal cloud forests."
     },
     {
@@ -1022,7 +2230,10 @@
       "lat": 19.72,
       "lon": 85.32,
       "elevation_m": 1,
-      "yields": {"food": 2, "gold": 2},
+      "yields": {
+        "food": 2,
+        "gold": 2
+      },
       "description": "Asia's largest brackish water lagoon and winter sanctuary for migratory birds."
     },
     {
@@ -1031,7 +2242,10 @@
       "lat": 19.976,
       "lon": 76.507,
       "elevation_m": 560,
-      "yields": {"science": 3, "faith": 1},
+      "yields": {
+        "science": 3,
+        "faith": 1
+      },
       "description": "Rare hyper-velocity meteorite impact crater carved into Deccan basalt."
     },
     {
@@ -1040,7 +2254,10 @@
       "lat": 30.73,
       "lon": 79.62,
       "elevation_m": 3658,
-      "yields": {"culture": 2, "faith": 2},
+      "yields": {
+        "culture": 2,
+        "faith": 2
+      },
       "description": "High-altitude UNESCO Himalayan alpine meadow bursting with endemic blooms."
     },
     {
@@ -1049,8 +2266,981 @@
       "lat": 24.55,
       "lon": 93.78,
       "elevation_m": 768,
-      "yields": {"food": 2, "science": 1, "culture": 2},
+      "yields": {
+        "food": 2,
+        "science": 1,
+        "culture": 2
+      },
       "description": "Largest freshwater lake in Northeast India; home to floating phumdis & Keibul Lamjao."
+    }
+  ],
+  "state_stats": {
+    "Andaman and Nicobar Islands": {
+      "literacy": 86.63,
+      "density": 46,
+      "nsdp_inr": 322567,
+      "rainfall_mm": 2967,
+      "gdp_tier": "High Per-Capita Island UT"
+    },
+    "Andhra Pradesh": {
+      "literacy": 67.02,
+      "density": 308,
+      "nsdp_inr": 266240,
+      "rainfall_mm": 940,
+      "gdp_tier": "Coastal Agri & Maritime Engine"
+    },
+    "Arunachal Pradesh": {
+      "literacy": 65.38,
+      "density": 17,
+      "nsdp_inr": 249075,
+      "rainfall_mm": 2780,
+      "gdp_tier": "Hydro & Biodiversity Frontier"
+    },
+    "Assam": {
+      "literacy": 72.19,
+      "density": 397,
+      "nsdp_inr": 159185,
+      "rainfall_mm": 2297,
+      "gdp_tier": "Brahmaputra Energy & Tea Basin"
+    },
+    "Bihar": {
+      "literacy": 61.8,
+      "density": 1106,
+      "nsdp_inr": 69321,
+      "rainfall_mm": 1205,
+      "gdp_tier": "High-Density Gangetic Agrarian Core"
+    },
+    "Chhattisgarh": {
+      "literacy": 70.28,
+      "density": 189,
+      "nsdp_inr": 162848,
+      "rainfall_mm": 1350,
+      "gdp_tier": "Coal, Steel & Rice Heartland"
+    },
+    "Delhi": {
+      "literacy": 86.2,
+      "density": 11320,
+      "nsdp_inr": 551747,
+      "rainfall_mm": 797,
+      "gdp_tier": "Imperial Capital & Services Core"
+    },
+    "Goa": {
+      "literacy": 88.7,
+      "density": 394,
+      "nsdp_inr": 585953,
+      "rainfall_mm": 3005,
+      "gdp_tier": "Top Major-State Per-Capita Prosperity"
+    },
+    "Gujarat": {
+      "literacy": 78.03,
+      "density": 308,
+      "nsdp_inr": 371016,
+      "rainfall_mm": 842,
+      "gdp_tier": "Industrial, Petrochem & Port Powerhouse"
+    },
+    "Haryana": {
+      "literacy": 75.55,
+      "density": 573,
+      "nsdp_inr": 353182,
+      "rainfall_mm": 617,
+      "gdp_tier": "NCR Tech, Auto & Green Revolution Belt"
+    },
+    "Himachal Pradesh": {
+      "literacy": 82.8,
+      "density": 123,
+      "nsdp_inr": 258196,
+      "rainfall_mm": 1251,
+      "gdp_tier": "Himalayan Hydro & Pharma Hub"
+    },
+    "India": {
+      "literacy": 72.99,
+      "density": 382,
+      "nsdp_inr": 205324,
+      "rainfall_mm": 1160,
+      "gdp_tier": "National Benchmark"
+    },
+    "Jammu and Kashmir": {
+      "literacy": 67.16,
+      "density": 124,
+      "nsdp_inr": 155398,
+      "rainfall_mm": 1011,
+      "gdp_tier": "Northern Mountain Valley Economy"
+    },
+    "Jharkhand": {
+      "literacy": 66.41,
+      "density": 414,
+      "nsdp_inr": 116663,
+      "rainfall_mm": 1326,
+      "gdp_tier": "Chota Nagpur Mineral & Steel Core"
+    },
+    "Karnataka": {
+      "literacy": 75.36,
+      "density": 319,
+      "nsdp_inr": 380906,
+      "rainfall_mm": 1248,
+      "gdp_tier": "Deep-Tech, Aerospace & Silicon Capital"
+    },
+    "Kerala": {
+      "literacy": 94.0,
+      "density": 860,
+      "nsdp_inr": 308338,
+      "rainfall_mm": 2924,
+      "gdp_tier": "Highest Literacy & Maritime Remittance Hub"
+    },
+    "Ladakh": {
+      "literacy": 74.27,
+      "density": 5,
+      "nsdp_inr": 155398,
+      "rainfall_mm": 97,
+      "gdp_tier": "Trans-Himalayan Cold Desert Frontier"
+    },
+    "Lakshadweep": {
+      "literacy": 91.85,
+      "density": 2013,
+      "nsdp_inr": 308338,
+      "rainfall_mm": 1560,
+      "gdp_tier": "Coral Atoll Archipelago"
+    },
+    "Madhya Pradesh": {
+      "literacy": 69.32,
+      "density": 236,
+      "nsdp_inr": 152615,
+      "rainfall_mm": 1160,
+      "gdp_tier": "Central Diamond, Agri & Clean Power Belt"
+    },
+    "Maharashtra": {
+      "literacy": 82.34,
+      "density": 365,
+      "nsdp_inr": 309340,
+      "rainfall_mm": 1250,
+      "gdp_tier": "Largest State Economy & Finance Hub"
+    },
+    "Manipur": {
+      "literacy": 76.94,
+      "density": 122,
+      "nsdp_inr": 138535,
+      "rainfall_mm": 1467,
+      "gdp_tier": "Eastern Valley & Look-East Gateway"
+    },
+    "Meghalaya": {
+      "literacy": 74.43,
+      "density": 132,
+      "nsdp_inr": 157141,
+      "rainfall_mm": 3837,
+      "gdp_tier": "Wettest Plateau on Earth"
+    },
+    "Mizoram": {
+      "literacy": 91.33,
+      "density": 52,
+      "nsdp_inr": 234996,
+      "rainfall_mm": 2500,
+      "gdp_tier": "High-Literacy Bamboo & Hill Economy"
+    },
+    "Nagaland": {
+      "literacy": 79.55,
+      "density": 119,
+      "nsdp_inr": 154828,
+      "rainfall_mm": 1800,
+      "gdp_tier": "Eastern Highland Frontier"
+    },
+    "Odisha": {
+      "literacy": 72.87,
+      "density": 269,
+      "nsdp_inr": 171025,
+      "rainfall_mm": 1489,
+      "gdp_tier": "Bauxite, Steel & Cyclone-Resilient Coast"
+    },
+    "Punjab": {
+      "literacy": 75.84,
+      "density": 551,
+      "nsdp_inr": 221197,
+      "rainfall_mm": 649,
+      "gdp_tier": "Five-River Granary & Light Industry"
+    },
+    "Rajasthan": {
+      "literacy": 66.11,
+      "density": 200,
+      "nsdp_inr": 166647,
+      "rainfall_mm": 494,
+      "gdp_tier": "Solar Superpower, Zinc & Heritage Realm"
+    },
+    "Sikkim": {
+      "literacy": 81.42,
+      "density": 86,
+      "nsdp_inr": 646183,
+      "rainfall_mm": 2740,
+      "gdp_tier": "Highest Per-Capita NSDP & Organic State"
+    },
+    "Tamil Nadu": {
+      "literacy": 80.09,
+      "density": 555,
+      "nsdp_inr": 361619,
+      "rainfall_mm": 998,
+      "gdp_tier": "Auto, Electronics & Precision Manufacturing"
+    },
+    "Telangana": {
+      "literacy": 66.54,
+      "density": 312,
+      "nsdp_inr": 387623,
+      "rainfall_mm": 905,
+      "gdp_tier": "Pharma, Cloud & Deccan Growth Engine"
+    },
+    "Tripura": {
+      "literacy": 87.22,
+      "density": 350,
+      "nsdp_inr": 187049,
+      "rainfall_mm": 2100,
+      "gdp_tier": "Natural Gas & Rubber Gateway"
+    },
+    "Uttar Pradesh": {
+      "literacy": 67.68,
+      "density": 829,
+      "nsdp_inr": 146938,
+      "rainfall_mm": 960,
+      "gdp_tier": "Most Populous Heartland & Expressway Core"
+    },
+    "Uttarakhand": {
+      "literacy": 78.82,
+      "density": 189,
+      "nsdp_inr": 250736,
+      "rainfall_mm": 1550,
+      "gdp_tier": "Sacred River Headwaters & Pharma Hub"
+    },
+    "West Bengal": {
+      "literacy": 76.26,
+      "density": 1029,
+      "nsdp_inr": 198451,
+      "rainfall_mm": 1750,
+      "gdp_tier": "Bengal Delta, Jute, Tea & Cultural Metropolis"
+    }
+  },
+  "infrastructure": {
+    "ports": [
+      {
+        "name": "Deendayal (Kandla) Port",
+        "state": "Gujarat",
+        "lat": 23.03,
+        "lon": 70.22,
+        "kind": "port",
+        "note": "Top Indian dry-bulk & crude oil gateway on Gulf of Kutch"
+      },
+      {
+        "name": "Mumbai Port",
+        "state": "Maharashtra",
+        "lat": 18.95,
+        "lon": 72.85,
+        "kind": "port",
+        "note": "Historic natural deep-water harbor of Western India"
+      },
+      {
+        "name": "JNPT (Nhava Sheva)",
+        "state": "Maharashtra",
+        "lat": 18.95,
+        "lon": 72.95,
+        "kind": "port",
+        "note": "India's premier container port & WDFC western terminus"
+      },
+      {
+        "name": "Mormugao Port",
+        "state": "Goa",
+        "lat": 15.41,
+        "lon": 73.8,
+        "kind": "port",
+        "note": "Iron ore & bulk coastal export harbor at Zuari estuary"
+      },
+      {
+        "name": "New Mangalore Port",
+        "state": "Karnataka",
+        "lat": 12.92,
+        "lon": 74.82,
+        "kind": "port",
+        "note": "All-weather coffee, petrochemical & LNG port"
+      },
+      {
+        "name": "Cochin Port",
+        "state": "Kerala",
+        "lat": 9.97,
+        "lon": 76.27,
+        "kind": "port",
+        "note": "Vallarpadam ICTT transshipment hub & naval shipyard"
+      },
+      {
+        "name": "V.O. Chidambaranar (Tuticorin)",
+        "state": "Tamil Nadu",
+        "lat": 8.76,
+        "lon": 78.18,
+        "kind": "port",
+        "note": "Gulf of Mannar deep-sea container & coastal thermal port"
+      },
+      {
+        "name": "Chennai Port",
+        "state": "Tamil Nadu",
+        "lat": 13.09,
+        "lon": 80.29,
+        "kind": "port",
+        "note": "Historic Coromandel container & automobile export gateway"
+      },
+      {
+        "name": "Kamarajar (Ennore) Port",
+        "state": "Tamil Nadu",
+        "lat": 13.26,
+        "lon": 80.33,
+        "kind": "port",
+        "note": "India's first corporatized major port near Chennai"
+      },
+      {
+        "name": "Visakhapatnam Port",
+        "state": "Andhra Pradesh",
+        "lat": 17.69,
+        "lon": 83.29,
+        "kind": "port",
+        "note": "Natural lagoon harbor protected by Dolphin's Nose"
+      },
+      {
+        "name": "Paradip Port",
+        "state": "Odisha",
+        "lat": 20.26,
+        "lon": 86.67,
+        "kind": "port",
+        "note": "Major East Coast bulk iron ore, coal & alumina port"
+      },
+      {
+        "name": "Syama Prasad Mookerjee (Kolkata-Haldia)",
+        "state": "West Bengal",
+        "lat": 22.02,
+        "lon": 88.06,
+        "kind": "port",
+        "note": "Riverine dock complex serving Eastern India & Nepal/Bhutan"
+      }
+    ],
+    "airports": [
+      {
+        "name": "Delhi Indira Gandhi Intl",
+        "iata": "DEL",
+        "lat": 28.56,
+        "lon": 77.1,
+        "kind": "airport",
+        "note": "India's busiest passenger & air-cargo aviation hub"
+      },
+      {
+        "name": "Mumbai Chhatrapati Shivaji Intl",
+        "iata": "BOM",
+        "lat": 19.09,
+        "lon": 72.87,
+        "kind": "airport",
+        "note": "Western commercial aviation fortress"
+      },
+      {
+        "name": "Bengaluru Kempegowda Intl",
+        "iata": "BLR",
+        "lat": 13.2,
+        "lon": 77.71,
+        "kind": "airport",
+        "note": "South India's fastest-growing tech & perishable cargo hub"
+      },
+      {
+        "name": "Hyderabad Rajiv Gandhi Intl",
+        "iata": "HYD",
+        "lat": 17.24,
+        "lon": 78.43,
+        "kind": "airport",
+        "note": "Deccan pharma cold-chain & transit aerotropolis"
+      },
+      {
+        "name": "Chennai Intl",
+        "iata": "MAA",
+        "lat": 12.99,
+        "lon": 80.17,
+        "kind": "airport",
+        "note": "Coromandel passenger & electronics air freight gateway"
+      },
+      {
+        "name": "Kolkata Netaji Subhas Intl",
+        "iata": "CCU",
+        "lat": 22.65,
+        "lon": 88.45,
+        "kind": "airport",
+        "note": "Primary aviation gateway to Eastern & Northeast India"
+      },
+      {
+        "name": "Ahmedabad SVPI",
+        "iata": "AMD",
+        "lat": 23.07,
+        "lon": 72.63,
+        "kind": "airport",
+        "note": "Gujarat industrial & international diaspora hub"
+      },
+      {
+        "name": "Kochi Intl",
+        "iata": "COK",
+        "lat": 10.15,
+        "lon": 76.4,
+        "kind": "airport",
+        "note": "World's first fully solar-powered international airport"
+      },
+      {
+        "name": "Pune Intl",
+        "iata": "PNQ",
+        "lat": 18.58,
+        "lon": 73.92,
+        "kind": "airport",
+        "note": "Dual-use defense & Western Deccan tech gateway"
+      },
+      {
+        "name": "Goa Manohar Intl (Mopa)",
+        "iata": "GOX",
+        "lat": 15.73,
+        "lon": 73.87,
+        "kind": "airport",
+        "note": "Konkan coast tourism & charter hub"
+      },
+      {
+        "name": "Lucknow CCS Intl",
+        "iata": "LKO",
+        "lat": 26.76,
+        "lon": 80.89,
+        "kind": "airport",
+        "note": "Central Gangetic aviation node"
+      },
+      {
+        "name": "Jaipur Intl",
+        "iata": "JAI",
+        "lat": 26.82,
+        "lon": 75.81,
+        "kind": "airport",
+        "note": "Rajasthan heritage & gem-trade gateway"
+      },
+      {
+        "name": "Guwahati LGBI",
+        "iata": "GAU",
+        "lat": 26.11,
+        "lon": 91.59,
+        "kind": "airport",
+        "note": "Brahmaputra regional hub linking all Seven Sisters"
+      },
+      {
+        "name": "Thiruvananthapuram Intl",
+        "iata": "TRV",
+        "lat": 8.48,
+        "lon": 76.92,
+        "kind": "airport",
+        "note": "Southernmost peninsula aviation & VSSC corridor"
+      },
+      {
+        "name": "Bhubaneswar Biju Patnaik",
+        "iata": "BBI",
+        "lat": 20.24,
+        "lon": 85.82,
+        "kind": "airport",
+        "note": "Kalinga coast aviation hub"
+      },
+      {
+        "name": "Srinagar Sheikh ul-Alam",
+        "iata": "SXR",
+        "lat": 33.99,
+        "lon": 74.77,
+        "kind": "airport",
+        "note": "High-altitude Kashmir Valley airbridge"
+      }
+    ],
+    "power_plants": [
+      {
+        "name": "Kudankulam Nuclear Station",
+        "state": "Tamil Nadu",
+        "lat": 8.17,
+        "lon": 77.71,
+        "kind": "nuclear",
+        "capacity_mw": 2000,
+        "note": "India's largest operational nuclear power complex (NPCIL VVER)"
+      },
+      {
+        "name": "Kakrapar Atomic Power Station",
+        "state": "Gujarat",
+        "lat": 21.24,
+        "lon": 73.35,
+        "kind": "nuclear",
+        "capacity_mw": 1840,
+        "note": "Home to India's first indigenous 700 MWe PHWR units"
+      },
+      {
+        "name": "Tarapur Atomic Power Station",
+        "state": "Maharashtra",
+        "lat": 19.83,
+        "lon": 72.66,
+        "kind": "nuclear",
+        "capacity_mw": 1400,
+        "note": "India's oldest commercial nuclear reactor site (1969)"
+      },
+      {
+        "name": "Rawatbhata Atomic Power Station",
+        "state": "Rajasthan",
+        "lat": 24.87,
+        "lon": 75.61,
+        "kind": "nuclear",
+        "capacity_mw": 1180,
+        "note": "Chambal basin heavy-water nuclear cluster"
+      },
+      {
+        "name": "Kaiga Generating Station",
+        "state": "Karnataka",
+        "lat": 14.86,
+        "lon": 74.44,
+        "kind": "nuclear",
+        "capacity_mw": 880,
+        "note": "Western Ghats nuclear station in Uttara Kannada"
+      },
+      {
+        "name": "Kalpakkam (Madras APS)",
+        "state": "Tamil Nadu",
+        "lat": 12.56,
+        "lon": 80.17,
+        "kind": "nuclear",
+        "capacity_mw": 440,
+        "note": "IGCAR nuclear research & fast-breeder campus"
+      },
+      {
+        "name": "Narora Atomic Power Station",
+        "state": "Uttar Pradesh",
+        "lat": 28.16,
+        "lon": 78.41,
+        "kind": "nuclear",
+        "capacity_mw": 440,
+        "note": "Upper Ganga plain seismic-hardened PHWR plant"
+      },
+      {
+        "name": "Bhadla Solar Park",
+        "state": "Rajasthan",
+        "lat": 27.54,
+        "lon": 71.92,
+        "kind": "solar",
+        "capacity_mw": 2245,
+        "note": "2,245 MW Thar Desert utility-scale solar powerhouse"
+      },
+      {
+        "name": "Pavagada Solar Park",
+        "state": "Karnataka",
+        "lat": 14.27,
+        "lon": 77.45,
+        "kind": "solar",
+        "capacity_mw": 2050,
+        "note": "2,050 MW Deccan plateau clean energy park"
+      },
+      {
+        "name": "Vindhyachal Thermal Station",
+        "state": "Madhya Pradesh",
+        "lat": 24.1,
+        "lon": 82.68,
+        "kind": "thermal",
+        "capacity_mw": 4760,
+        "note": "India's largest coal-fired power station (NTPC Singrauli)"
+      },
+      {
+        "name": "Mundra Thermal Complex",
+        "state": "Gujarat",
+        "lat": 22.82,
+        "lon": 69.55,
+        "kind": "thermal",
+        "capacity_mw": 4620,
+        "note": "Supercritical coastal power hub in Kutch"
+      },
+      {
+        "name": "Koyna Hydroelectric Project",
+        "state": "Maharashtra",
+        "lat": 17.4,
+        "lon": 73.75,
+        "kind": "hydro",
+        "capacity_mw": 1960,
+        "note": "India's largest completed hydro complex in Western Ghats"
+      },
+      {
+        "name": "Tehri Hydro Complex",
+        "state": "Uttarakhand",
+        "lat": 30.38,
+        "lon": 78.48,
+        "kind": "hydro",
+        "capacity_mw": 1000,
+        "note": "260.5 m tallest rockfill dam on Bhagirathi River"
+      }
+    ]
+  },
+  "trade_corridors": [
+    {
+      "name": "Golden Quadrilateral (West)",
+      "kind": "highway",
+      "from": "Delhi",
+      "to": "Mumbai",
+      "via": [
+        "New Delhi",
+        "Jaipur",
+        "Ahmedabad",
+        "Surat",
+        "Mumbai"
+      ],
+      "note": "Part of 5,846 km Golden Quadrilateral + WDFC freight backbone"
+    },
+    {
+      "name": "Golden Quadrilateral (East)",
+      "kind": "rail",
+      "from": "Delhi",
+      "to": "Kolkata",
+      "via": [
+        "New Delhi",
+        "Kanpur",
+        "Varanasi",
+        "Patna",
+        "Kolkata"
+      ],
+      "note": "Gangetic high-density EDFC rail & trade spine"
+    },
+    {
+      "name": "Golden Quadrilateral (South-West)",
+      "kind": "highway",
+      "from": "Mumbai",
+      "to": "Chennai",
+      "via": [
+        "Mumbai",
+        "Pune",
+        "Bengaluru",
+        "Chennai"
+      ],
+      "note": "Auto, Electronics & Tech Highway across Western Ghats to Coromandel"
+    },
+    {
+      "name": "Golden Quadrilateral (Coromandel)",
+      "kind": "maritime",
+      "from": "Chennai",
+      "to": "Kolkata",
+      "via": [
+        "Chennai",
+        "Visakhapatnam",
+        "Bhubaneswar",
+        "Kolkata"
+      ],
+      "note": "East Coast steel, port & maritime logistics corridor"
+    },
+    {
+      "name": "Deccan Tech & Pharma Axis",
+      "kind": "tech",
+      "from": "Hyderabad",
+      "to": "Bengaluru",
+      "via": [
+        "Hyderabad",
+        "Bengaluru"
+      ],
+      "note": "India's twin R&D, SaaS & Aerospace innovation spine"
+    },
+    {
+      "name": "North-South Central Spine",
+      "kind": "rail",
+      "from": "Delhi",
+      "to": "Hyderabad",
+      "via": [
+        "New Delhi",
+        "Bhopal",
+        "Nagpur",
+        "Hyderabad"
+      ],
+      "note": "Zero-Mile central rail artery linking North & Deccan"
+    },
+    {
+      "name": "Malabar Maritime Link",
+      "kind": "maritime",
+      "from": "Mumbai",
+      "to": "Kochi",
+      "via": [
+        "Mumbai",
+        "Panaji",
+        "Kochi",
+        "Thiruvananthapuram"
+      ],
+      "note": "Arabian Sea spice, Naval & deepwater transshipment lane"
+    },
+    {
+      "name": "Northeast Frontier Corridor",
+      "kind": "rail",
+      "from": "Kolkata",
+      "to": "Guwahati",
+      "via": [
+        "Kolkata",
+        "Siliguri",
+        "Guwahati"
+      ],
+      "note": "Siliguri Chicken's Neck gateway into Brahmaputra Valley"
+    }
+  ],
+  "city_profiles": {
+    "Mumbai": {
+      "pill": "FINANCIAL CAPITAL",
+      "gdp_usd_b": 310,
+      "tech_share_pct": 15.0,
+      "workforce_label": "FinTech & Commerce Share",
+      "districts": [
+        "Commercial Hub",
+        "Harbor",
+        "Theater Square"
+      ]
+    },
+    "New Delhi": {
+      "pill": "IMPERIAL CAPITAL",
+      "gdp_usd_b": 293,
+      "tech_share_pct": 15.0,
+      "workforce_label": "Services & Governance Share",
+      "districts": [
+        "Government Plaza",
+        "Commercial Hub",
+        "Aerodrome"
+      ]
+    },
+    "Bengaluru": {
+      "pill": "TECH CAPITAL",
+      "gdp_usd_b": 130,
+      "tech_share_pct": 33.0,
+      "workforce_label": "India GCC Tech Share",
+      "districts": [
+        "Campus",
+        "Spaceport",
+        "Industrial Zone"
+      ]
+    },
+    "Kolkata": {
+      "pill": "BENGAL METROPOLIS",
+      "gdp_usd_b": 150,
+      "tech_share_pct": 4.0,
+      "workforce_label": "East Port & Cultural Share",
+      "districts": [
+        "Theater Square",
+        "Harbor",
+        "Campus"
+      ]
+    },
+    "Chennai": {
+      "pill": "DETROIT & PORT HUB",
+      "gdp_usd_b": 95,
+      "tech_share_pct": 8.0,
+      "workforce_label": "SaaS & Auto Workforce",
+      "districts": [
+        "Industrial Zone",
+        "Harbor",
+        "Campus"
+      ]
+    },
+    "Hyderabad": {
+      "pill": "DECCAN BIO & CLOUD",
+      "gdp_usd_b": 90,
+      "tech_share_pct": 13.0,
+      "workforce_label": "India GCC Tech Share",
+      "districts": [
+        "Campus",
+        "Commercial Hub",
+        "Aerodrome"
+      ]
+    },
+    "Ahmedabad": {
+      "pill": "INDUSTRIAL TITAN",
+      "gdp_usd_b": 80,
+      "tech_share_pct": 3.5,
+      "workforce_label": "Textiles & Petrochem Core",
+      "districts": [
+        "Industrial Zone",
+        "Commercial Hub",
+        "Campus"
+      ]
+    },
+    "Pune": {
+      "pill": "OXFORD OF THE EAST",
+      "gdp_usd_b": 72,
+      "tech_share_pct": 11.0,
+      "workforce_label": "Engineering & Auto Share",
+      "districts": [
+        "Campus",
+        "Industrial Zone",
+        "Encampment"
+      ]
+    },
+    "Surat": {
+      "pill": "DIAMOND & SILK PORT",
+      "gdp_usd_b": 60,
+      "tech_share_pct": 1.5,
+      "workforce_label": "Global Gem Trade Hub",
+      "districts": [
+        "Commercial Hub",
+        "Industrial Zone"
+      ]
+    },
+    "Jaipur": {
+      "pill": "RAJPUT CITADEL",
+      "gdp_usd_b": 28,
+      "tech_share_pct": 1.2,
+      "workforce_label": "Tourism & Gem Craft",
+      "districts": [
+        "Theater Square",
+        "Encampment"
+      ]
+    },
+    "Kochi": {
+      "pill": "SPICE HARBOR",
+      "gdp_usd_b": 26,
+      "tech_share_pct": 1.8,
+      "workforce_label": "Maritime & Solar Aviation",
+      "districts": [
+        "Harbor",
+        "Commercial Hub"
+      ]
+    },
+    "Visakhapatnam": {
+      "pill": "EASTERN NAVAL PORT",
+      "gdp_usd_b": 44,
+      "tech_share_pct": 1.4,
+      "workforce_label": "Steel & Naval Dockyard",
+      "districts": [
+        "Harbor",
+        "Industrial Zone"
+      ]
+    },
+    "Thiruvananthapuram": {
+      "pill": "ROCKET & LITERACY HUB",
+      "gdp_usd_b": 21,
+      "tech_share_pct": 2.0,
+      "workforce_label": "ISRO Spaceport & R&D",
+      "districts": [
+        "Spaceport",
+        "Campus"
+      ]
+    },
+    "Varanasi": {
+      "pill": "ETERNAL HOLY CITY",
+      "gdp_usd_b": 15,
+      "tech_share_pct": 0.5,
+      "workforce_label": "Silk & Heritage Pilgrimage",
+      "districts": [
+        "Holy Site",
+        "Theater Square"
+      ]
+    },
+    "Amritsar": {
+      "pill": "SACRED GRANARY",
+      "gdp_usd_b": 14,
+      "tech_share_pct": 0.4,
+      "workforce_label": "Wheat Basin & Heritage",
+      "districts": [
+        "Holy Site",
+        "Commercial Hub"
+      ]
+    },
+    "Patna": {
+      "pill": "ANCIENT MAGADHA",
+      "gdp_usd_b": 22,
+      "tech_share_pct": 0.6,
+      "workforce_label": "Ganga Riverine Trade",
+      "districts": [
+        "Campus",
+        "Commercial Hub"
+      ]
+    },
+    "Nagpur": {
+      "pill": "ZERO MILE LOGISTICS",
+      "gdp_usd_b": 27,
+      "tech_share_pct": 0.9,
+      "workforce_label": "Central Multimodal Cargo",
+      "districts": [
+        "Industrial Zone",
+        "Aerodrome"
+      ]
+    },
+    "Guwahati": {
+      "pill": "BRAHMAPUTRA GATEWAY",
+      "gdp_usd_b": 18,
+      "tech_share_pct": 0.5,
+      "workforce_label": "NE Refining & Tea Hub",
+      "districts": [
+        "Commercial Hub",
+        "Campus"
+      ]
+    },
+    "Bhubaneswar": {
+      "pill": "KALINGA TEMPLE TECH",
+      "gdp_usd_b": 19,
+      "tech_share_pct": 1.1,
+      "workforce_label": "Mineral & Eastern IT Hub",
+      "districts": [
+        "Holy Site",
+        "Campus"
+      ]
+    },
+    "Chandigarh": {
+      "pill": "PLANNED CAPITAL",
+      "gdp_usd_b": 18,
+      "tech_share_pct": 1.2,
+      "workforce_label": "Regional Admin & Literacy",
+      "districts": [
+        "Campus",
+        "Theater Square"
+      ]
+    }
+  },
+  "cultural_wonders": [
+    {
+      "name": "Taj Mahal",
+      "state": "Uttar Pradesh",
+      "lat": 27.1751,
+      "lon": 78.0421,
+      "category": "cultural_wonder",
+      "yields": {
+        "culture": 3,
+        "faith": 2,
+        "gold": 2
+      },
+      "description": "Marble mausoleum on the Yamuna at Agra; iconic UNESCO World Heritage monument."
+    },
+    {
+      "name": "Hampi Vijayanagara",
+      "state": "Karnataka",
+      "lat": 15.335,
+      "lon": 76.46,
+      "category": "cultural_wonder",
+      "yields": {
+        "culture": 3,
+        "faith": 1,
+        "production": 1
+      },
+      "description": "14th-century Tungabhadra capital of boulders, temples & stone chariots."
+    },
+    {
+      "name": "Konark Sun Temple",
+      "state": "Odisha",
+      "lat": 19.8875,
+      "lon": 86.0947,
+      "category": "cultural_wonder",
+      "yields": {
+        "culture": 2,
+        "faith": 2
+      },
+      "description": "13th-century Kalinga sandstone chariot dedicated to Surya on Bay of Bengal."
+    },
+    {
+      "name": "Ellora Kailasa Caves",
+      "state": "Maharashtra",
+      "lat": 20.0258,
+      "lon": 75.1781,
+      "category": "cultural_wonder",
+      "yields": {
+        "faith": 2,
+        "culture": 2,
+        "production": 1
+      },
+      "description": "Monolithic rock-cut Buddhist, Hindu & Jain temple complex carved into Deccan basalt."
+    },
+    {
+      "name": "Khajuraho Temples",
+      "state": "Madhya Pradesh",
+      "lat": 24.8531,
+      "lon": 79.919,
+      "category": "cultural_wonder",
+      "yields": {
+        "culture": 3,
+        "faith": 1
+      },
+      "description": "Chandela dynasty Nagara-style sandstone temple ensemble."
     }
   ]
 }

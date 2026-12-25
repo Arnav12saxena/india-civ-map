@@ -101,6 +101,7 @@ def main() -> None:
             {"name": r["name"], "length_km": r["length_km"], "basin_note": r["basin_note"]}
             for r in data["rivers"]
         ],
+        "state_stats": data.get("state_stats", {}),
         "cities": [
             {
                 "name": c["name"],
@@ -114,9 +115,18 @@ def main() -> None:
                 "specialty": c["specialty"],
                 "col": c["col"],
                 "row": c["row"],
+                "pill": c.get("pill"),
+                "gdp_usd_b": c.get("gdp_usd_b"),
+                "tech_share_pct": c.get("tech_share_pct"),
+                "workforce_label": c.get("workforce_label"),
+                "districts_planned": c.get("districts_planned", []),
+                "state_literacy": c.get("state_literacy"),
+                "state_nsdp_inr": c.get("state_nsdp_inr"),
+                "state_density": c.get("state_density"),
             }
             for c in data["cities"]
         ],
+        "districts_civ": data.get("districts_civ", []),
         "resources": data["resources"],
         "natural_wonders": [
             {
@@ -126,6 +136,9 @@ def main() -> None:
             }
             for nw in data["natural_wonders"]
         ],
+        "cultural_wonders": data.get("cultural_wonders", []),
+        "infrastructure": data.get("infrastructure", []),
+        "trade_corridors": data.get("trade_corridors", []),
         "tile_rle": ";".join(rle_parts),
         "river_tile_names": river_tile_names,
     }
